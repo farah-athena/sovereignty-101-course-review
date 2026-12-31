@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="CA_SOV101_M1_L1_1" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata><schema>ADL SCORM</schema><schemaversion>1.2</schemaversion></metadata>
+  <organizations default="ORG1">
+    <organization identifier="ORG1">
+      <title>1.1 Welcome to Sovereignty 101</title>
+      <item identifier="ITEM1" identifierref="RES1" isvisible="true">
+        <title>1.1 Welcome to Sovereignty 101</title>
+        <adlcp:masteryscore>0</adlcp:masteryscore>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES1" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="CREDITS.md"/>
+      <file href="assets/audio/l11_end1.mp3"/>
+      <file href="assets/audio/l11_end2.mp3"/>
+      <file href="assets/audio/next.mp3"/>
+      <file href="assets/audio/s01_1.mp3"/>
+      <file href="assets/audio/s01_2.mp3"/>
+      <file href="assets/audio/s01_3.mp3"/>
+      <file href="assets/audio/s01_4.mp3"/>
+      <file href="assets/audio/s01_5.mp3"/>
+      <file href="assets/audio/s01_6.mp3"/>
+      <file href="assets/audio/s01_start.mp3"/>
+      <file href="assets/audio/s02_1.mp3"/>
+      <file href="assets/audio/s02_2.mp3"/>
+      <file href="assets/audio/s02_3.mp3"/>
+      <file href="assets/audio/s02_4.mp3"/>
+      <file href="assets/audio/s02_5.mp3"/>
+      <file href="assets/audio/s02_6.mp3"/>
+      <file href="assets/audio/s02_ack1.mp3"/>
+      <file href="assets/audio/s03_1.mp3"/>
+      <file href="assets/audio/s03_2.mp3"/>
+      <file href="assets/audio/s03_3.mp3"/>
+      <file href="assets/audio/s03_4.mp3"/>
+      <file href="assets/audio/s03_g1.mp3"/>
+      <file href="assets/audio/s03_g2.mp3"/>
+      <file href="assets/audio/s03_g3.mp3"/>
+      <file href="assets/audio/s03_g4.mp3"/>
+      <file href="assets/audio/s03_t1.mp3"/>
+      <file href="assets/audio/s03_t2.mp3"/>
+      <file href="assets/audio/s03_t3.mp3"/>
+      <file href="assets/audio/s03_t4.mp3"/>
+      <file href="assets/audio/s04_1.mp3"/>
+      <file href="assets/audio/s04_2.mp3"/>
+      <file href="assets/audio/s04_c1.mp3"/>
+      <file href="assets/audio/s04_c1b.mp3"/>
+      <file href="assets/audio/s04_c1c.mp3"/>
+      <file href="assets/audio/s04_c2.mp3"/>
+      <file href="assets/audio/s04_c2b.mp3"/>
+      <file href="assets/audio/s04_c2c.mp3"/>
+      <file href="assets/audio/s04_c3.mp3"/>
+      <file href="assets/audio/s04_c3b.mp3"/>
+      <file href="assets/audio/s04_c3c.mp3"/>
+      <file href="assets/audio/s05_1.mp3"/>
+      <file href="assets/audio/s05_2.mp3"/>
+      <file href="assets/audio/s05_3.mp3"/>
+      <file href="assets/audio/s05_4.mp3"/>
+      <file href="assets/audio/s05_5.mp3"/>
+      <file href="assets/audio/s05_r1.mp3"/>
+      <file href="assets/audio/s05_r2.mp3"/>
+      <file href="assets/audio/s05_r3.mp3"/>
+      <file href="assets/audio/s06_1.mp3"/>
+      <file href="assets/audio/s06_2.mp3"/>
+      <file href="assets/audio/s06_done.mp3"/>
+      <file href="assets/audio/s06_no1.mp3"/>
+      <file href="assets/audio/s06_no2.mp3"/>
+      <file href="assets/audio/s06_no3.mp3"/>
+      <file href="assets/audio/s06_no4.mp3"/>
+      <file href="assets/audio/s06_ok1.mp3"/>
+      <file href="assets/audio/s06_ok2.mp3"/>
+      <file href="assets/audio/s06_ok3.mp3"/>
+      <file href="assets/audio/s06_ok4.mp3"/>
+      <file href="assets/docs/My_Sovereignty_101_Study_Plan.pdf"/>
+      <file href="assets/fonts/DMSans.ttf"/>
+      <file href="assets/fonts/Fraunces.ttf"/>
+      <file href="assets/fonts/Poppins-Bold.ttf"/>
+      <file href="assets/fonts/Poppins-Medium.ttf"/>
+      <file href="assets/fonts/Poppins-Regular.ttf"/>
+      <file href="assets/fonts/Poppins-SemiBold.ttf"/>
+      <file href="assets/img/dana_happy.webp"/>
+      <file href="assets/img/omar_happy.webp"/>
+      <file href="assets/img/paul_study.webp"/>
+      <file href="assets/img/s02_guide.webp"/>
+      <file href="assets/img/s03_dana.webp"/>
+      <file href="assets/img/s03_omar.webp"/>
+      <file href="assets/img/s04_con.webp"/>
+      <file href="assets/img/s04_edu.webp"/>
+      <file href="assets/img/s04_sov.webp"/>
+      <file href="assets/img/s14_q2.webp"/>
+      <file href="assets/img/welcome_desk.webp"/>
+      <file href="assets/video/s01_welcome.mp4"/>
+      <file href="assets/video/s03_dana.mp4"/>
+      <file href="assets/video/s05_study.mp4"/>
+      <file href="css/lesson.css"/>
+      <file href="css/player.css"/>
+      <file href="css/slides.css"/>
+      <file href="index.html"/>
+      <file href="js/content.js"/>
+      <file href="js/player.js"/>
+      <file href="js/slides.js"/>
+    </resource>
+  </resources>
+</manifest>
