@@ -29,14 +29,33 @@ P.register('s01',{render:function(el,s,d){
    T('p','wgreet',a[1])+
    '<ul class="wpts">'+a.slice(2,5).map(function(g,j){return '<li class="ci" data-k="'+g.k+'" aria-hidden="true"><span class="pn" aria-hidden="true">'+(j+1)+'</span><span>'+esc(g.o)+'</span></li>';}).join('')+'</ul>'+
    T('p','wnote',a[5])+
+   '<div class="startrow ci" data-k="s01_start" aria-hidden="true"><button type="button" class="startbtn" aria-disabled="true" aria-label="Start"><span>Start</span><span class="startarrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="startsheen" aria-hidden="true"></span></button><span class="starttext">'+esc(C.clips.s01_start)+'</span></div>'+
   '</div>'+
   '<figure class="wr"><div class="frame goldframe" aria-hidden="true"></div><div class="frame thinframe" aria-hidden="true"></div><div class="photo"><img src="assets/img/welcome_desk.webp" alt="An open notebook with handwritten notes and a fountain pen on a sunlit wooden desk, beside a cup of tea and a closed navy notebook"><span class="sheen" aria-hidden="true"></span></div></figure>'+
  '</div>';
- var wr=$('.wr',el);
+ var wr=$('.wr',el),btn=$('.startbtn',el),row=$('.startrow',el);
+ function setButton(enabled){btn.setAttribute('aria-disabled',enabled?'false':'true');btn.classList.toggle('unlocked',enabled);}
  if(s.done){restore(el,a);wr.classList.add('on');P.last=null;}
+ btn.addEventListener('click',function(){
+   if(!s.done||s.finishing||btn.getAttribute('aria-disabled')==='true')return;
+   P.go(1);
+ });
+ function closing(){
+   var tk=P.token;
+   s.finishing=true;setButton(false);
+   P.resetNext=function(){hide(el,['s01_start']);setButton(false);s.finishing=true;};
+   P.run([{k:'s01_start',t:C.clips.s01_start}],function(){reveal(el,'s01_start');},function(){
+     if(tk!==P.token)return;
+     s.done=true;s.finishing=false;P.maxUnlocked=Math.max(P.maxUnlocked,1);
+     P.navUI();P.SC.save();setButton(true);
+     var active=document.activeElement;
+     if(!active||active===document.body||active.id==='slide')btn.focus({preventScroll:true});
+   });
+ }
  function play(){
-   P.resetNext=function(){hide(el);wr.classList.remove('on');};
-   P.run(a,function(i,g){reveal(el,g.k);if(i===0)wr.classList.add('on');},function(){P.complete(d,false);});
+   P.resetNext=function(){hide(el);wr.classList.remove('on');setButton(false);};
+   if(s.done)setButton(false);
+   P.run(a,function(i,g){reveal(el,g.k);if(i===0)wr.classList.add('on');},closing);
  }
  return play;
 }});

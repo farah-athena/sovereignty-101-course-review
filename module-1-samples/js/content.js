@@ -21,7 +21,8 @@ window.CONTENT={
   "s04_c3b": "Everything here is for education.",
   "s04_c3c": "It is not legal advice.",
   "next": "Click Next to continue.",
-  "end": "You have finished these two screens."
+  "end": "You have finished these two screens.",
+  "s01_start": "Click Start to begin the module."
  },
  "durations": {
   "s01_1": 2.42,
@@ -42,7 +43,8 @@ window.CONTENT={
   "s04_c3b": 2.5,
   "s04_c3c": 2.14,
   "next": 1.87,
-  "end": 2.5
+  "end": 2.5,
+  "s01_start": 2.35
  },
  "cues": {
   "s01_1": 0.265,
@@ -63,7 +65,8 @@ window.CONTENT={
   "s04_c3b": 0.253,
   "s04_c3c": 0.252,
   "next": 0.237,
-  "end": 0.263
+  "end": 0.263,
+  "s01_start": 0.242
  },
  "slides": [
   {

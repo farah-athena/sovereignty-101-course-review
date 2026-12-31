@@ -69,7 +69,7 @@ function segEnd(R,i){if(R.dead||R.idx!==i||R.inGap)return;revealNow(R,i);R.max=M
 P.toggle=function(){var R=E;if(!R){P.replay();return;}if(R.done){P.replay();return;}
  if(R.paused){R.paused=false;hideGate();if(R.pendingNext){R.pendingNext=false;startSeg(R,R.idx+1,0);}else if(!R.inGap)doPlay(R);}
  else{R.paused=true;try{au.pause();}catch(e){}}ui();};
-P.replay=function(){var R=P.last;if(!R)return;if(E&&E!==R)P.stop();R.dead=false;E=R;R.done=false;R.fired={};if(R.onReset)R.onReset();R.paused=false;R.pendingNext=false;R.blocked=false;setBusy(true);startSeg(R,0,0);};
+P.replay=function(){var R=P.last;if(!R)return;if(E&&E!==R)P.stop();R.dead=false;E=R;R.done=false;R.fired={};if(R.list[0].k==='s01_start'){R.afterDone=false;clearTimeout(R.t);}if(R.onReset)R.onReset();R.paused=false;R.pendingNext=false;R.blocked=false;setBusy(true);startSeg(R,0,0);};
 function seekTo(t){var R=E;if(!R)return;t=Math.max(0,Math.min(t,R.max));var i=0;while(i<R.list.length-1&&R.off[i+1]<=t)i++;
  if(R.done){R.done=false;setBusy(true);}
  if(i===R.idx&&!R.inGap&&au.src){try{au.currentTime=t-R.off[i];}catch(e){}if(!R.paused&&au.paused)doPlay(R);}else startSeg(R,i,t-R.off[i]);ui();}
@@ -88,6 +88,7 @@ function updHint(){hint.textContent='';}
 P.setHint=function(t){P.hint=t;updHint();};
 var LOCK='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>';P.LOCK=LOCK;
 function navUI(){var s=st(P.i),ok=s.done&&!P.ended;
+ bNext.hidden=(C.slides[P.i].id==='s01');
  bNext.setAttribute('aria-disabled',ok?'false':'true');bNext.setAttribute('aria-label',ok?'Next':'Next, locked until this screen is complete');bNext.classList.toggle('ready',ok);
  bBack.setAttribute('aria-disabled',P.i===0&&!P.ended?'true':'false');
  $('#snum').textContent=C.slides[P.i].num||pad(P.i+1);$('#stot').textContent=pad(C.total||N);
