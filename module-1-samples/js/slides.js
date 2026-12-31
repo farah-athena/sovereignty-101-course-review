@@ -31,7 +31,7 @@ P.register('s01',{render:function(el,s,d){
    T('p','wnote',a[5])+
    '<div class="startrow ci" data-k="s01_start" aria-hidden="true"><button type="button" class="startbtn" aria-disabled="true" aria-label="Start"><span>Start</span><span class="startarrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="startsheen" aria-hidden="true"></span></button><span class="starttext">'+esc(C.clips.s01_start)+'</span></div>'+
   '</div>'+
-  '<figure class="wr"><div class="frame goldframe" aria-hidden="true"></div><div class="frame thinframe" aria-hidden="true"></div><div class="photo"><img src="assets/img/welcome_desk.webp?v=8400183399c1" alt="An open notebook with handwritten notes and a fountain pen on a sunlit wooden desk, beside a cup of tea and a closed navy notebook"><span class="sheen" aria-hidden="true"></span></div></figure>'+
+  '<figure class="wr"><div class="frame goldframe" aria-hidden="true"></div><div class="frame thinframe" aria-hidden="true"></div><div class="photo"><img src="assets/img/welcome_desk.webp?v=834a44bd7715" alt="An open notebook with handwritten notes and a fountain pen on a sunlit wooden desk, beside a cup of tea and a closed navy notebook"><span class="sheen" aria-hidden="true"></span></div></figure>'+
  '</div>';
  var wr=$('.wr',el),btn=$('.startbtn',el),row=$('.startrow',el);
  function setButton(enabled){btn.setAttribute('aria-disabled',enabled?'false':'true');btn.classList.toggle('unlocked',enabled);}
