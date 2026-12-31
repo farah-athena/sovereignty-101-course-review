@@ -489,3 +489,5 @@ svg.tap{width:20px;height:20px;flex:none;color:var(--golddk)}
 .cycle-grid{top:114px;bottom:58px}
 .match-grid{top:112px;bottom:98px}
 .match-fb{bottom:54px}
+
+.tick path{stroke:#fff;stroke-width:3.4;stroke-dasharray:none;stroke-dashoffset:0;animation:none}

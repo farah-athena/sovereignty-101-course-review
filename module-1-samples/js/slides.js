@@ -46,7 +46,7 @@ P.register('s01',{render:function(el,s,d){
    T('p','wnote',a[5])+
    '<div class="startrow ci" data-k="s01_start" aria-hidden="true"><button type="button" class="startbtn" aria-disabled="true" aria-label="Start"><span>Start</span><span class="startarrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="startsheen" aria-hidden="true"></span></button><span class="starttext">'+esc(C.clips.s01_start)+'</span></div>'+
   '</div>'+
-  '<figure class="wr"><div class="frame goldframe" aria-hidden="true"></div><div class="frame thinframe" aria-hidden="true"></div><div class="photo"><img src="assets/img/welcome_desk.webp?v=55f97b78dfe1" alt="An open notebook with handwritten notes and a fountain pen on a sunlit wooden desk, beside a cup of tea and a closed navy notebook"><span class="sheen" aria-hidden="true"></span></div></figure>'+
+  '<figure class="wr"><div class="frame goldframe" aria-hidden="true"></div><div class="frame thinframe" aria-hidden="true"></div><div class="photo"><img src="assets/img/welcome_desk.webp?v=f677330f4083" alt="An open notebook with handwritten notes and a fountain pen on a sunlit wooden desk, beside a cup of tea and a closed navy notebook"><span class="sheen" aria-hidden="true"></span></div></figure>'+
  '</div>';
  var wr=$('.wr',el),btn=$('.startbtn',el);
  function setButton(enabled){btn.setAttribute('aria-disabled',enabled?'false':'true');btn.classList.toggle('unlocked',enabled);}
@@ -129,8 +129,8 @@ P.register('s03',{render:function(el,s,d){
   '<div class="ambient ambient-c" aria-hidden="true"></div>'+
   '<div class="slhead compact">'+T('h1','sh',a[0])+'</div>'+
   '<div class="duo-row">'+
-   '<article class="persona ci" data-k="'+a[1].k+'" aria-hidden="true"><img src="assets/img/dana_think.webp?v=55f97b78dfe1" alt="Dana looking thoughtfully at her phone beside a notebook"><div><b>Dana</b><p>'+esc(a[1].o)+'</p></div></article>'+
-   '<article class="persona ci" data-k="'+a[2].k+'" aria-hidden="true"><img src="assets/img/omar_think.webp?v=55f97b78dfe1" alt="Omar seated at his sunlit study desk looking at his weekly planner and laptop"><div><b>Omar</b><p>'+esc(a[2].o)+'</p></div></article>'+
+   '<article class="persona ci" data-k="'+a[1].k+'" aria-hidden="true"><img src="assets/img/dana_think.webp?v=f677330f4083" alt="Dana looking thoughtfully at her phone beside a notebook"><div><b>Dana</b><p>'+esc(a[1].o)+'</p></div></article>'+
+   '<article class="persona ci" data-k="'+a[2].k+'" aria-hidden="true"><img src="assets/img/omar_think.webp?v=f677330f4083" alt="Omar seated at his sunlit study desk looking at his weekly planner and laptop"><div><b>Omar</b><p>'+esc(a[2].o)+'</p></div></article>'+
   '</div>'+
   '<p class="si ci" data-k="'+a[3].k+'" aria-hidden="true">'+icon('tap','tap')+esc(a[3].o)+'</p>'+
   '<div class="goals-grid">'+d.goals.map(function(g,j){
@@ -275,7 +275,7 @@ P.register('s05',{render:function(el,s,d){
   '<div class="persp-grid">'+
    '<figure class="persp-fig ci" data-k="'+a[0].k+'" aria-hidden="true">'+
      '<div class="frame goldframe" aria-hidden="true"></div>'+
-     '<div class="photo"><img src="assets/img/paul_study.webp?v=55f97b78dfe1" alt="A sunlit study table with classic navy and cream hardcover books, an open journal, a gold fountain pen, and a brass compass"></div>'+
+     '<div class="photo"><img src="assets/img/paul_study.webp?v=f677330f4083" alt="A sunlit study table with classic navy and cream hardcover books, an open journal, a gold fountain pen, and a brass compass"></div>'+
      '<button type="button" class="reslink ci" data-k="'+a[3].k+'" aria-hidden="true">'+icon('play')+'<span>Open full welcome videos in Resources</span></button>'+
    '</figure>'+
    '<div class="persp-r">'+
@@ -664,7 +664,7 @@ P.register('s10',{render:function(el,s,d){
      '<div class="pdf-card ci" data-k="'+d.pdf.k+'" aria-hidden="true">'+
        '<span class="pdf-ic">'+icon('dl')+'</span>'+
        '<div><b>My Sovereignty 101 Study Plan</b><p>'+esc(d.pdf.o)+'</p></div>'+
-       '<a class="pdf-btn" href="assets/docs/My_Sovereignty_101_Study_Plan.pdf?v=55f97b78dfe1" download="My_Sovereignty_101_Study_Plan.pdf">Download PDF</a>'+
+       '<a class="pdf-btn" href="assets/docs/My_Sovereignty_101_Study_Plan.pdf?v=f677330f4083" download="My_Sovereignty_101_Study_Plan.pdf">Download PDF</a>'+
      '</div>'+
    '</div>'+
   '</div>'+
@@ -891,8 +891,8 @@ P.register('s18',{render:function(el,s,d){
      T('p','res-p subtle',seq[2])+
      (passed?(
        '<div class="duo-mini ci" data-k="'+seq[1].k+'" aria-hidden="true">'+
-         '<figure><img src="assets/img/dana_happy.webp?v=55f97b78dfe1" alt="Dana smiling with her phone and notebook"><figcaption>Dana is exploring Law and Consent.</figcaption></figure>'+
-         '<figure><img src="assets/img/omar_happy.webp?v=55f97b78dfe1" alt="Omar smiling with his weekly study planner"><figcaption>Omar has his Sunday study hour ready.</figcaption></figure>'+
+         '<figure><img src="assets/img/dana_happy.webp?v=f677330f4083" alt="Dana smiling with her phone and notebook"><figcaption>Dana is exploring Law and Consent.</figcaption></figure>'+
+         '<figure><img src="assets/img/omar_happy.webp?v=f677330f4083" alt="Omar smiling with his weekly study planner"><figcaption>Omar has his Sunday study hour ready.</figcaption></figure>'+
        '</div>'+
        '<div class="conf-box ci" data-k="'+seq[2].k+'" aria-hidden="true">'+
          '<span class="conf-lbl">How confident do you feel starting Module 2?</span>'+
