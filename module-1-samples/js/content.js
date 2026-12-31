@@ -546,39 +546,39 @@ window.CONTENT={
     {
      "k": "s02_1",
      "t": "How to navigate this module.",
-     "o": "How to navigate this module."
+     "o": "Navigate this module"
     },
     {
      "k": "s02_2",
      "t": "Use Menu to see the module map, and Resources for your study plan and full videos.",
-     "o": "Use Menu to see the module map, and Resources for your study plan and full videos."
+     "o": "Menu & Resources"
     },
     {
      "k": "s02_3",
      "t": "Use closed captions, or C C, and Sound to adjust how you listen.",
-     "o": "Use closed captions, or C C, and Sound to adjust how you listen."
+     "o": "Captions (CC) & Sound"
     },
     {
      "k": "s02_4",
      "t": "Use the seek bar or Replay whenever you want to hear a line again.",
-     "o": "Use the seek bar or Replay whenever you want to hear a line again."
+     "o": "Seek bar & Replay"
     },
     {
      "k": "s02_5",
      "t": "Each screen unlocks Next once you finish every step.",
-     "o": "Each screen unlocks Next once you finish every step."
+     "o": "Finish each step to unlock Next"
     },
     {
      "k": "s02_6",
      "t": "Before we begin, please confirm the educational purpose notice.",
-     "o": "Before we begin, please confirm the educational purpose notice."
+     "o": "Confirm educational notice"
     }
    ],
    "ack": [
     {
      "k": "s02_ack1",
      "t": "Thank you. Everything in this Masterclass is for educational purposes only, and is not legal advice.",
-     "o": "Thank you. Everything in this Masterclass is for educational purposes only, and is not legal advice."
+     "o": "Confirmed \u2014 education only, not legal advice."
     }
    ],
    "close": []
@@ -734,7 +734,9 @@ window.CONTENT={
        "t": "It means you stand on your own authority.",
        "o": "It means you stand on your own authority."
       }
-     ]
+     ],
+     "img": "s04_sov.webp",
+     "alt": "A polished brass compass resting on an open cream journal beside a fountain pen"
     },
     {
      "icon": "handshake",
@@ -754,7 +756,9 @@ window.CONTENT={
        "t": "with full knowledge of what you agree to.",
        "o": "with full knowledge of what you agree to."
       }
-     ]
+     ],
+     "img": "s04_con.webp",
+     "alt": "Hands carefully reviewing an open printed agreement beside a gold fountain pen"
     },
     {
      "icon": "book",
@@ -774,7 +778,9 @@ window.CONTENT={
        "t": "It is not legal advice.",
        "o": "It is not legal advice."
       }
-     ]
+     ],
+     "img": "s04_edu.webp",
+     "alt": "Neatly stacked navy and cream hardcover study books beside a warm brass lamp"
     }
    ],
    "close": []
@@ -788,27 +794,27 @@ window.CONTENT={
     {
      "k": "s05_1",
      "t": "PaulMichael's opening perspective.",
-     "o": "PaulMichael's opening perspective."
+     "o": "PaulMichael's Opening Perspective"
     },
     {
      "k": "s05_2",
      "t": "I am PaulMichael Rowland, and I am glad you are here.",
-     "o": "I am PaulMichael Rowland, and I am glad you are here."
+     "o": "\u201cWelcome \u2014 I am glad you are here.\u201d"
     },
     {
      "k": "s05_3",
      "t": "In this Masterclass, you will explore where your rights come from, and how consent, law and status fit together.",
-     "o": "In this Masterclass, you will explore where your rights come from, and how consent, law and status fit together."
+     "o": "Rights, consent, law & status"
     },
     {
      "k": "s05_4",
      "t": "You are the one in charge of your learning. You can open the full welcome videos anytime in Resources.",
-     "o": "You are the one in charge of your learning. You can open the full welcome videos anytime in Resources."
+     "o": "Learn at your own pace"
     },
     {
      "k": "s05_5",
      "t": "Select your number-one goal for this Masterclass.",
-     "o": "Select your number-one goal for this Masterclass."
+     "o": "Choose your #1 goal"
     }
    ],
    "goals": [
@@ -817,7 +823,7 @@ window.CONTENT={
      "fb": {
       "k": "s05_r1",
       "t": "A strong place to start. Knowing what sovereignty and informed consent mean builds the foundation for every module ahead.",
-      "o": "A strong place to start. Knowing what sovereignty and informed consent mean builds the foundation for every module ahead."
+      "o": "Strong start \u2014 sovereignty & informed consent."
      }
     },
     {
@@ -825,7 +831,7 @@ window.CONTENT={
      "fb": {
       "k": "s05_r2",
       "t": "Great choice. You will soon see which part of the roadmap focuses directly on law, agencies, consent and contracts.",
-      "o": "Great choice. You will soon see which part of the roadmap focuses directly on law, agencies, consent and contracts."
+      "o": "Look for Part 3: Law and Consent."
      }
     },
     {
@@ -833,7 +839,7 @@ window.CONTENT={
      "fb": {
       "k": "s05_r3",
       "t": "Small steps add up. One focused lesson each week will take you far across this Masterclass.",
-      "o": "Small steps add up. One focused lesson each week will take you far across this Masterclass."
+      "o": "One focused lesson a week adds up."
      }
     }
    ],
@@ -848,12 +854,12 @@ window.CONTENT={
     {
      "k": "s06_1",
      "t": "Quick check: Sovereignty and Consent.",
-     "o": "Quick check: Sovereignty and Consent."
+     "o": "Quick Check: Sovereignty & Consent"
     },
     {
      "k": "s06_2",
      "t": "Sort each statement into the right category. Drag a card or select it, then choose a bin.",
-     "o": "Sort each statement into the right category. Drag a card or select it, then choose a bin."
+     "o": "Sort each statement into a category"
     }
    ],
    "zones": [
@@ -884,7 +890,9 @@ window.CONTENT={
       "k": "s06_no1",
       "t": "Not quite. Think about which idea describes standing on your own authority.",
       "o": "Not quite. Think about which idea describes standing on your own authority."
-     }
+     },
+     "img": "s04_sov.webp",
+     "alt": "Brass compass on an open journal"
     },
     {
      "id": "i2",
@@ -899,7 +907,9 @@ window.CONTENT={
       "k": "s06_no2",
       "t": "Try again. This person has full knowledge and agrees on purpose.",
       "o": "Try again. This person has full knowledge and agrees on purpose."
-     }
+     },
+     "img": "s04_con.webp",
+     "alt": "Hands carefully reviewing a printed agreement"
     },
     {
      "id": "i3",
@@ -914,7 +924,9 @@ window.CONTENT={
       "k": "s06_no3",
       "t": "Look closely. Does this person have full knowledge of what they agree to?",
       "o": "Look closely. Does this person have full knowledge of what they agree to?"
-     }
+     },
+     "img": "s14_q2.webp",
+     "alt": "Printed agreement pages on a sunlit wooden table"
     },
     {
      "id": "i4",
@@ -929,13 +941,15 @@ window.CONTENT={
       "k": "s06_no4",
       "t": "Not quite. Reviewing the details before agreeing is part of informed consent.",
       "o": "Not quite. Reviewing the details before agreeing is part of informed consent."
-     }
+     },
+     "img": "s02_guide.webp",
+     "alt": "Open notebook and laptop on a tidy desk"
     }
    ],
    "done": {
     "k": "s06_done",
     "t": "Nice work. You can tell self-rule, informed consent, and uninformed agreement apart.",
-    "o": "Nice work. You can tell self-rule, informed consent, and uninformed agreement apart."
+    "o": "All 4 statements sorted!"
    },
    "close": []
   },
@@ -948,12 +962,12 @@ window.CONTENT={
     {
      "k": "s07_1",
      "t": "The Five-Part Masterclass Roadmap.",
-     "o": "The Five-Part Masterclass Roadmap."
+     "o": "Five-Part Masterclass Roadmap"
     },
     {
      "k": "s07_2",
      "t": "Select each stop, in order, to see what the Masterclass covers.",
-     "o": "Select each stop, in order, to see what the Masterclass covers."
+     "o": "Select each stop, in order"
     }
    ],
    "stops": [
@@ -970,9 +984,11 @@ window.CONTENT={
       {
        "k": "s07_p1b",
        "t": "Start here and learn how the course works.",
-       "o": "Start here and learn how the course works."
+       "o": "How the course works"
       }
-     ]
+     ],
+     "img": "s07_1.webp",
+     "alt": "Sunlit doorway opening into a welcoming bright study room"
     },
     {
      "num": "2",
@@ -986,9 +1002,11 @@ window.CONTENT={
       {
        "k": "s07_p2b",
        "t": "Learn what sovereignty means and see the founding story.",
-       "o": "Learn what sovereignty means and see the founding story."
+       "o": "Sovereignty & the founding story"
       }
-     ]
+     ],
+     "img": "s07_2.webp",
+     "alt": "Warm morning sunlight on classic limestone columns"
     },
     {
      "num": "3",
@@ -1002,9 +1020,11 @@ window.CONTENT={
       {
        "k": "s07_p3b",
        "t": "Learn how law, agencies, consent and contracts work.",
-       "o": "Learn how law, agencies, consent and contracts work."
+       "o": "Law, agencies, consent & contracts"
       }
-     ]
+     ],
+     "img": "s07_3.webp",
+     "alt": "Polished brass balance scales beside parchment documents on an oak desk"
     },
     {
      "num": "4",
@@ -1018,9 +1038,11 @@ window.CONTENT={
       {
        "k": "s07_p4b",
        "t": "Explore the Rockefellers, schools, medicine and the Federal Reserve.",
-       "o": "Explore the Rockefellers, schools, medicine and the Federal Reserve."
+       "o": "Rockefellers, schools, medicine & the Fed"
       }
-     ]
+     ],
+     "img": "s07_4.webp",
+     "alt": "Vintage leather-bound history volumes and an antique brass globe in a sunlit library"
     },
     {
      "num": "5",
@@ -1034,9 +1056,11 @@ window.CONTENT={
       {
        "k": "s07_p5b",
        "t": "Meet Your Strawman, see private business, and plan your next step.",
-       "o": "Meet Your Strawman, see private business, and plan your next step."
+       "o": "Your Strawman, private business & next steps"
       }
-     ]
+     ],
+     "img": "s07_5.webp",
+     "alt": "Golden-hour sunlit path leading gently forward toward an open horizon"
     }
    ],
    "close": []
@@ -1055,17 +1079,17 @@ window.CONTENT={
     {
      "k": "s08_2",
      "t": "I want to learn how consent and contracts work.",
-     "o": "I want to learn how consent and contracts work."
+     "o": "Consent & contracts \u2014"
     },
     {
      "k": "s08_2b",
      "t": "Where should I begin?",
-     "o": "Where should I begin?"
+     "o": "where should I begin?"
     },
     {
      "k": "s08_3",
      "t": "What advice would you give Dana?",
-     "o": "What advice would you give Dana?"
+     "o": "Advise Dana"
     }
    ],
    "options": [
@@ -1085,7 +1109,7 @@ window.CONTENT={
       {
        "k": "s08_a2",
        "t": "Law and Consent covers law, agencies, consent and contracts.",
-       "o": "Law and Consent covers law, agencies, consent and contracts."
+       "o": "Covers law, agencies, consent & contracts."
       },
       {
        "k": "s08_a3",
@@ -1110,7 +1134,7 @@ window.CONTENT={
       {
        "k": "s08_b2",
        "t": "History covers the Rockefellers, schools, medicine and the Federal Reserve.",
-       "o": "History covers the Rockefellers, schools, medicine and the Federal Reserve."
+       "o": "History covers Rockefellers, schools, medicine & the Fed."
       },
       {
        "k": "s08_b3",
@@ -1135,7 +1159,7 @@ window.CONTENT={
       {
        "k": "s08_c2",
        "t": "She can start here, then choose the part that fits her goals.",
-       "o": "She can start here, then choose the part that fits her goals."
+       "o": "Start here, then pick the part that fits."
       },
       {
        "k": "s08_c3",
@@ -1162,12 +1186,12 @@ window.CONTENT={
     {
      "k": "s09_1",
      "t": "Your Masterclass Study Toolkit.",
-     "o": "Your Masterclass Study Toolkit."
+     "o": "Masterclass Study Toolkit"
     },
     {
      "k": "s09_2",
      "t": "Select each hotspot on the desk, in order, to see how each tool helps you learn.",
-     "o": "Select each hotspot on the desk, in order, to see how each tool helps you learn."
+     "o": "Select each object on the desk, in order"
     }
    ],
    "spots": [
@@ -1176,8 +1200,8 @@ window.CONTENT={
      "num": "1",
      "title": "Interactive Lessons",
      "icon": "play",
-     "x": 20,
-     "y": 30,
+     "x": 24,
+     "y": 27,
      "segs": [
       {
        "k": "s09_h1a",
@@ -1187,7 +1211,7 @@ window.CONTENT={
       {
        "k": "s09_h1b",
        "t": "Short, active lessons where you watch, click, flip and check at your own pace.",
-       "o": "Short, active lessons where you watch, click, flip and check at your own pace."
+       "o": "Short, active lessons at your own pace."
       }
      ]
     },
@@ -1196,8 +1220,8 @@ window.CONTENT={
      "num": "2",
      "title": "Concept Cards",
      "icon": "cards",
-     "x": 52,
-     "y": 22,
+     "x": 56,
+     "y": 19,
      "segs": [
       {
        "k": "s09_h2a",
@@ -1207,7 +1231,7 @@ window.CONTENT={
       {
        "k": "s09_h2b",
        "t": "Flashcards you flip to review key terms like sovereignty and consent.",
-       "o": "Flashcards you flip to review key terms like sovereignty and consent."
+       "o": "Flip to review key terms & meanings."
       }
      ]
     },
@@ -1216,8 +1240,8 @@ window.CONTENT={
      "num": "3",
      "title": "Knowledge Checks",
      "icon": "check",
-     "x": 80,
-     "y": 34,
+     "x": 81,
+     "y": 31,
      "segs": [
       {
        "k": "s09_h3a",
@@ -1227,7 +1251,7 @@ window.CONTENT={
       {
        "k": "s09_h3b",
        "t": "Quick questions that confirm what you have learned before you move on.",
-       "o": "Quick questions that confirm what you have learned before you move on."
+       "o": "Quick checks to confirm recall."
       }
      ]
     },
@@ -1236,8 +1260,8 @@ window.CONTENT={
      "num": "4",
      "title": "Archive Class Recordings",
      "icon": "film",
-     "x": 33,
-     "y": 70,
+     "x": 39,
+     "y": 72,
      "segs": [
       {
        "k": "s09_h4a",
@@ -1247,7 +1271,7 @@ window.CONTENT={
       {
        "k": "s09_h4b",
        "t": "Full Creditor Academy classes kept from the first Sovereignty 101 course.",
-       "o": "Full Creditor Academy classes kept from the first Sovereignty 101 course."
+       "o": "Full classes from the first Sovereignty 101 course."
       }
      ]
     },
@@ -1256,8 +1280,8 @@ window.CONTENT={
      "num": "5",
      "title": "Counselor Calls",
      "icon": "phone",
-     "x": 68,
-     "y": 72,
+     "x": 74,
+     "y": 71,
      "segs": [
       {
        "k": "s09_h5a",
@@ -1267,7 +1291,7 @@ window.CONTENT={
       {
        "k": "s09_h5b",
        "t": "Book a one-on-one call with a counselor whenever you want personal guidance.",
-       "o": "Book a one-on-one call with a counselor whenever you want personal guidance."
+       "o": "One-on-one guidance when you want help."
       }
      ]
     }
@@ -1283,12 +1307,12 @@ window.CONTENT={
     {
      "k": "s10_1",
      "t": "The Watch, Try, and Do Method.",
-     "o": "The Watch, Try, and Do Method."
+     "o": "Watch, Try, and Do"
     },
     {
      "k": "s10_2",
      "t": "Select each step, in order, to build an active study habit.",
-     "o": "Select each step, in order, to build an active study habit."
+     "o": "Select each step, in order"
     }
    ],
    "steps": [
@@ -1305,9 +1329,11 @@ window.CONTENT={
       {
        "k": "s10_s1b",
        "t": "Play the lesson or video. Pause and take notes when a point stands out.",
-       "o": "Play the lesson or video. Pause and take notes when a point stands out."
+       "o": "Play, pause & note key points."
       }
-     ]
+     ],
+     "img": "s10_watch.webp",
+     "alt": "Learner wearing headphones watching a focused online lesson on a laptop"
     },
     {
      "num": "2",
@@ -1322,9 +1348,11 @@ window.CONTENT={
       {
        "k": "s10_s2b",
        "t": "Flip the cards, explore each tab, and try the knowledge check in every lesson.",
-       "o": "Flip the cards, explore each tab, and try the knowledge check in every lesson."
+       "o": "Flip cards, open tabs & try the check."
       }
-     ]
+     ],
+     "img": "s10_try.webp",
+     "alt": "Hands flipping gold-edged cream study flashcards beside a tablet"
     },
     {
      "num": "3",
@@ -1339,15 +1367,17 @@ window.CONTENT={
       {
        "k": "s10_s3b",
        "t": "Write down one idea in your notebook that you want to reflect on this week.",
-       "o": "Write down one idea in your notebook that you want to reflect on this week."
+       "o": "Write one takeaway for your week."
       }
-     ]
+     ],
+     "img": "s10_do.webp",
+     "alt": "Hand writing a practical takeaway note in an open cream journal with a gold pen"
     }
    ],
    "pdf": {
     "k": "s10_pdf",
     "t": "You can also download your one-page Study Plan in Portable Document Format, or P D F, below or in Resources.",
-    "o": "You can also download your one-page Study Plan in Portable Document Format, or P D F, below or in Resources."
+    "o": "Printable one-page Study Plan (PDF)."
    },
    "close": []
   },
@@ -1365,17 +1395,17 @@ window.CONTENT={
     {
      "k": "s11_2",
      "t": "I have one hour on Sunday evenings to study.",
-     "o": "I have one hour on Sunday evenings to study."
+     "o": "One hour on Sunday evenings \u2014"
     },
     {
      "k": "s11_2b",
      "t": "How should I use my hour, and when should I book a counselor call?",
-     "o": "How should I use my hour, and when should I book a counselor call?"
+     "o": "how should I study & when to call?"
     },
     {
      "k": "s11_3",
      "t": "Which weekly plan works best for Omar?",
-     "o": "Which weekly plan works best for Omar?"
+     "o": "Choose Omar\u2019s weekly plan"
     }
    ],
    "options": [
@@ -1395,7 +1425,7 @@ window.CONTENT={
       {
        "k": "s11_a2",
        "t": "Skipping the cards and checks leaves out the Try and Do steps.",
-       "o": "Skipping the cards and checks leaves out the Try and Do steps."
+       "o": "Skipping cards & checks misses Try and Do."
       },
       {
        "k": "s11_a3",
@@ -1420,7 +1450,7 @@ window.CONTENT={
       {
        "k": "s11_b2",
        "t": "One focused lesson a week uses Watch, Try, and Do, and a counselor call is there whenever he wants personal guidance.",
-       "o": "One focused lesson a week uses Watch, Try, and Do, and a counselor call is there whenever he wants personal guidance."
+       "o": "One lesson a week + counselor call when needed."
       },
       {
        "k": "s11_b3",
@@ -1445,7 +1475,7 @@ window.CONTENT={
       {
        "k": "s11_c2",
        "t": "Starting with a lesson first helps Omar bring specific questions to his counselor.",
-       "o": "Starting with a lesson first helps Omar bring specific questions to his counselor."
+       "o": "Try a lesson first to bring clear questions."
       },
       {
        "k": "s11_c3",
@@ -1472,12 +1502,12 @@ window.CONTENT={
     {
      "k": "s12_1",
      "t": "Practice: Match the Tool to the Need.",
-     "o": "Practice: Match the Tool to the Need."
+     "o": "Match the Tool to the Need"
     },
     {
      "k": "s12_2",
      "t": "Match each learner need to the right Creditor Academy tool. Drag a need onto a tool, or select one of each.",
-     "o": "Match each learner need to the right Creditor Academy tool. Drag a need onto a tool, or select one of each."
+     "o": "Match each need to its tool"
     }
    ],
    "pairs": [
@@ -1494,7 +1524,9 @@ window.CONTENT={
       "k": "s12_no1",
       "t": "Not quite. Which tool is built for quick word-and-meaning review?",
       "o": "Not quite. Which tool is built for quick word-and-meaning review?"
-     }
+     },
+     "img": "s12_cards.webp",
+     "alt": "Stack of gold-edged cream flashcards"
     },
     {
      "id": "m2",
@@ -1509,7 +1541,9 @@ window.CONTENT={
       "k": "s12_no2",
       "t": "Try again. Look for the tool that tests your recall.",
       "o": "Try again. Look for the tool that tests your recall."
-     }
+     },
+     "img": "s12_check.webp",
+     "alt": "Quiz checklist with a green checkmark and brass pen"
     },
     {
      "id": "m3",
@@ -1524,7 +1558,9 @@ window.CONTENT={
       "k": "s12_no3",
       "t": "Not that one. Which tool stores full past classes?",
       "o": "Not that one. Which tool stores full past classes?"
-     }
+     },
+     "img": "s12_rec.webp",
+     "alt": "Tablet showing a recorded lecture video player"
     },
     {
      "id": "m4",
@@ -1539,13 +1575,15 @@ window.CONTENT={
       "k": "s12_no4",
       "t": "Try again. Which tool connects you directly with a person for help?",
       "o": "Try again. Which tool connects you directly with a person for help?"
-     }
+     },
+     "img": "s12_call.webp",
+     "alt": "Smartphone resting on a brass stand ready for a call"
     }
    ],
    "done": {
     "k": "s12_done",
     "t": "All four tools matched. You are ready for the Final Knowledge Check.",
-    "o": "All four tools matched. You are ready for the Final Knowledge Check."
+    "o": "All 4 tools matched!"
    },
    "close": []
   },
@@ -1600,7 +1638,9 @@ window.CONTENT={
     "t": "Not quite. In this Masterclass, sovereignty means the right to rule yourself and stand on your own authority, framed strictly for education.",
     "o": "Not quite. In this Masterclass, sovereignty means the right to rule yourself and stand on your own authority, framed strictly for education."
    },
-   "close": []
+   "close": [],
+   "img": "s13_q1.webp",
+   "alt": "Two friends talking warmly over coffee with an open notebook on the table"
   },
   {
    "id": "s14",
@@ -1653,7 +1693,9 @@ window.CONTENT={
     "t": "Not quite. Informed consent requires full knowledge of what you agree to before saying yes on purpose.",
     "o": "Not quite. Informed consent requires full knowledge of what you agree to before saying yes on purpose."
    },
-   "close": []
+   "close": [],
+   "img": "s14_q2.webp",
+   "alt": "Learner calmly reading every page of a printed agreement before deciding"
   },
   {
    "id": "s15",
@@ -1706,7 +1748,9 @@ window.CONTENT={
     "t": "Not quite. History is the part that explores the Rockefellers, schools, medicine, and the Federal Reserve.",
     "o": "Not quite. History is the part that explores the Rockefellers, schools, medicine, and the Federal Reserve."
    },
-   "close": []
+   "close": [],
+   "img": "s15_q3.webp",
+   "alt": "Member exploring vintage history books beside an antique brass globe"
   },
   {
    "id": "s16",
@@ -1759,7 +1803,9 @@ window.CONTENT={
     "t": "Not quite. Full classes from the first Sovereignty 101 course are found in Archive Class Recordings.",
     "o": "Not quite. Full classes from the first Sovereignty 101 course are found in Archive Class Recordings."
    },
-   "close": []
+   "close": [],
+   "img": "s16_q4.webp",
+   "alt": "Learner wearing headphones watching a full archived class recording on a laptop"
   },
   {
    "id": "s17",
@@ -1812,7 +1858,9 @@ window.CONTENT={
     "t": "Not quite. The Watch, Try, and Do method pairs focused viewing with active cards and checks, plus one written takeaway.",
     "o": "Not quite. The Watch, Try, and Do method pairs focused viewing with active cards and checks, plus one written takeaway."
    },
-   "close": []
+   "close": [],
+   "img": "s17_q5.webp",
+   "alt": "Maya studying calmly at a sunlit oak desk with her laptop, flashcards and notebook"
   },
   {
    "id": "s18",
@@ -1823,17 +1871,17 @@ window.CONTENT={
     {
      "k": "s18_p1",
      "t": "Congratulations! You passed Module 1.",
-     "o": "Congratulations! You passed Module 1."
+     "o": "Congratulations \u2014 Module 1 Passed!"
     },
     {
      "k": "s18_p2",
      "t": "Just like Dana and Omar, you now know what sovereignty and consent mean, how the five-part roadmap works, and how to use your study toolkit each week.",
-     "o": "Just like Dana and Omar, you now know what sovereignty and consent mean, how the five-part roadmap works, and how to use your study toolkit each week."
+     "o": "Sovereignty, consent, 5-part roadmap & weekly toolkit \u2014 ready."
     },
     {
      "k": "s18_p3",
      "t": "Choose how confident you feel below, or continue to your next module in Athena Learning Management System.",
-     "o": "Choose how confident you feel below, or continue to your next module in Athena Learning Management System."
+     "o": "Share your confidence below or continue to Module 2."
     }
    ],
    "fail": [
@@ -1845,21 +1893,21 @@ window.CONTENT={
     {
      "k": "s18_f2",
      "t": "You need 80 percent, or four of five, to pass Module 1.",
-     "o": "You need 80 percent, or four of five, to pass Module 1."
+     "o": "80% (4 of 5) required to pass."
     },
     {
      "k": "s18_f3",
      "t": "Select Retry Knowledge Check below to try the five questions again.",
-     "o": "Select Retry Knowledge Check below to try the five questions again."
+     "o": "Select Retry Knowledge Check below."
     }
    ],
    "conf": {
     "k": "s18_conf",
     "t": "Thank you for sharing. Small steps add up, and you are in charge of your learning.",
-    "o": "Thank you for sharing. Small steps add up, and you are in charge of your learning."
+    "o": "Thank you! Small steps add up."
    },
    "close": []
   }
  ],
- "version": "1578dfcbe35b"
+ "version": "0c6420790049"
 };

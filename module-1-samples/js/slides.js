@@ -34,6 +34,39 @@ function T(tag,cls,g){var text=cls==='ct'?g.o.replace(/\.$/,''):g.o;return '<'+t
 function keys(list){return list.map(function(g){return g.k;});}
 function restore(el,list){list.forEach(function(g){reveal(el,g.k);});}
 
+function imgSrc(f){return 'assets/img/'+f+'?v='+encodeURIComponent(C.version||'1');}
+function vidHTML(vid,poster){
+ return '<video class="amb-video" muted loop playsinline preload="metadata" poster="'+imgSrc(poster)+'" aria-hidden="true" tabindex="-1"><source src="assets/video/'+vid+'?v='+encodeURIComponent(C.version||'1')+'" type="video/mp4"></video>'+
+  '<button type="button" class="gv-motion amb-motion" aria-label="Pause background video"><svg class="gv-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg><svg class="gv-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></button>';
+}
+function wireVideo(el,isShown){
+ var video=$('.amb-video',el),btn=$('.amb-motion',el);
+ if(!video||!btn)return function(){};
+ video.muted=true;video.defaultMuted=true;
+ var reduced=window.matchMedia('(prefers-reduced-motion: reduce)'),userPaused=false;
+ function ui(){
+  var st=video.paused;btn.classList.toggle('stopped',st);
+  btn.setAttribute('aria-label',st?'Play background video':'Pause background video');
+  video.classList.toggle('ready',!video.paused||video.currentTime>0);
+ }
+ function sync(){
+  if(!el.isConnected||el.inert){video.pause();return;}
+  if((!isShown||isShown())&&!userPaused&&!reduced.matches&&!document.hidden){
+   var pr=video.play();if(pr&&pr.catch)pr.catch(function(){ui();});
+  }else video.pause();
+  ui();
+ }
+ btn.addEventListener('click',function(){
+  if(video.paused){userPaused=false;var pr=video.play();if(pr&&pr.catch)pr.catch(function(){});}
+  else{userPaused=true;video.pause();}
+ });
+ video.addEventListener('play',ui);video.addEventListener('pause',ui);
+ reduced.addEventListener('change',sync);document.addEventListener('visibilitychange',sync);
+ var t=setInterval(function(){if(!el.isConnected||el.inert){video.pause();if(!el.isConnected){clearInterval(t);reduced.removeEventListener('change',sync);document.removeEventListener('visibilitychange',sync);}}},250);
+ return sync;
+}
+
+
 /* ---------- S01 Welcome (EXACTLY as approved) ---------- */
 P.register('s01',{render:function(el,s,d){
  var a=d.intro;
@@ -46,9 +79,9 @@ P.register('s01',{render:function(el,s,d){
    T('p','wnote',a[5])+
    '<div class="startrow ci" data-k="s01_start" aria-hidden="true"><button type="button" class="startbtn" aria-disabled="true" aria-label="Start"><span>Start</span><span class="startarrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="startsheen" aria-hidden="true"></span></button><span class="starttext">'+esc(C.clips.s01_start)+'</span></div>'+
   '</div>'+
-  '<figure class="wr"><div class="frame goldframe" aria-hidden="true"></div><div class="frame thinframe" aria-hidden="true"></div><div class="photo"><img src="assets/img/welcome_desk.webp?v=1578dfcbe35b" alt="An open notebook with handwritten notes and a fountain pen on a sunlit wooden desk, beside a cup of tea and a closed navy notebook"><span class="sheen" aria-hidden="true"></span></div></figure>'+
+  '<figure class="wr"><div class="frame goldframe" aria-hidden="true"></div><div class="frame thinframe" aria-hidden="true"></div><div class="photo"><img src="assets/img/welcome_desk.webp?v=0c6420790049" alt="An open notebook with handwritten notes and a fountain pen on a sunlit wooden desk, beside a cup of tea and a closed navy notebook">'+vidHTML('s01_welcome.mp4','welcome_desk.webp')+'<span class="sheen" aria-hidden="true"></span></div></figure>'+
  '</div>';
- var wr=$('.wr',el),btn=$('.startbtn',el);
+ var wr=$('.wr',el),btn=$('.startbtn',el),syncV=wireVideo(el,function(){return wr.classList.contains('on');});
  function setButton(enabled){btn.setAttribute('aria-disabled',enabled?'false':'true');btn.classList.toggle('unlocked',enabled);}
  if(s.done){restore(el,a);wr.classList.add('on');P.last=null;}
  btn.addEventListener('click',function(){
@@ -66,9 +99,9 @@ P.register('s01',{render:function(el,s,d){
    });
  }
  return function(){
-   if(s.done){restore(el,a);wr.classList.add('on');reveal(el,'s01_start');setButton(true);return;}
+   if(s.done){restore(el,a);wr.classList.add('on');reveal(el,'s01_start');setButton(true);syncV();return;}
    P.resetNext=function(){hide(el,keys(a).concat(['s01_start']));wr.classList.remove('on');setButton(false);};
-   P.run(a,function(i,g){reveal(el,g.k);if(i===0)wr.classList.add('on');},closing);
+   P.run(a,function(i,g){reveal(el,g.k);if(i===0){wr.classList.add('on');syncV();}},closing);
  };
 }});
 
@@ -76,25 +109,27 @@ P.register('s01',{render:function(el,s,d){
 P.register('s02',{render:function(el,s,d){
  var a=d.intro;
  var tiles=[
-  {ic:'menu',ttl:'Menu & Resources',seg:a[1]},
-  {ic:'cc',ttl:'Captions & Sound',seg:a[2]},
-  {ic:'replay',ttl:'Seek Bar & Replay',seg:a[3]},
-  {ic:'lock',ttl:'Step-by-Step Progress',seg:a[4]}
+  {ic:'menu',seg:a[1]},
+  {ic:'cc',seg:a[2]},
+  {ic:'replay',seg:a[3]},
+  {ic:'lock',seg:a[4]}
  ];
  el.innerHTML='<div class="cv notice-cv">'+
   '<div class="ambient ambient-c" aria-hidden="true"></div>'+
-  '<div class="slhead">'+T('h1','sh',a[0])+'</div>'+
+  '<div class="slhead compact">'+T('h1','sh',a[0])+'</div>'+
   '<div class="notice-grid">'+
-   '<div class="nav-tiles">'+tiles.map(function(t){
-     return '<div class="ntile ci" data-k="'+t.seg.k+'" aria-hidden="true"><span class="ntic">'+icon(t.ic)+'</span><div><b>'+esc(t.ttl)+'</b><p>'+esc(t.seg.o)+'</p></div></div>';
-   }).join('')+'</div>'+
+   '<div class="nav-col">'+
+     '<figure class="s02-photo ci" data-k="'+a[0].k+'" aria-hidden="true"><img src="assets/img/s02_guide.webp?v=0c6420790049" alt="A tidy light oak desk with an open laptop showing a clean course player, a navy notebook, a brass pen, and a cup of tea"></figure>'+
+     '<div class="nav-tiles">'+tiles.map(function(t){
+       return '<div class="ntile compact ci" data-k="'+t.seg.k+'" aria-hidden="true"><span class="ntic">'+icon(t.ic)+'</span><b>'+esc(t.seg.o)+'</b></div>';
+     }).join('')+'</div>'+
+   '</div>'+
    '<div class="ed-card ci" data-k="'+a[5].k+'" aria-hidden="true">'+
-     '<div class="ed-top"><span class="ed-ic">'+icon('shield')+'</span><h2>Educational Purpose Notice</h2></div>'+
-     '<p class="ed-lead">'+esc(a[5].o)+'</p>'+
-     '<p class="ed-body">Everything in the Sovereignty 101 Masterclass is for educational purposes only. It is not legal advice.</p>'+
+     '<div class="ed-top"><span class="ed-ic">'+icon('shield')+'</span><h2>Educational Purpose</h2></div>'+
+     '<p class="ed-body">For educational purposes only.<br>Not legal advice.</p>'+
      '<button type="button" class="ack-btn" role="checkbox" aria-checked="false" aria-disabled="true">'+
        '<span class="ack-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5 9.5-9.5"/></svg></span>'+
-       '<span>I understand this Masterclass is for educational purposes only.</span>'+
+       '<span>I understand — education only.</span>'+
      '</button>'+
      '<div class="ack-fb ci" data-k="'+d.ack[0].k+'" aria-hidden="true">'+tickSVG()+'<span>'+esc(d.ack[0].o)+'</span></div>'+
    '</div>'+
@@ -137,7 +172,7 @@ P.register('s03',{render:function(el,s,d){
   '<div class="gv-people">'+people.map(function(p,j){
     return '<figure class="gv-person gv-'+p.cls+' ci" data-k="'+p.k+'" aria-hidden="true">'+
       '<div class="gv-photo"><img src="assets/img/'+p.img+'.webp" alt="'+esc(p.alt)+'">'+
-      (j===0?'<video class="gv-video" muted loop playsinline preload="metadata" poster="assets/img/s03_dana.webp?v=1578dfcbe35b" aria-hidden="true" tabindex="-1"><source src="assets/video/s03_dana.mp4?v=1578dfcbe35b" type="video/mp4"></video><button type="button" class="gv-motion" aria-label="Pause background video"><svg class="gv-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg><svg class="gv-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></button>':'')+
+      (j===0?'<video class="gv-video" muted loop playsinline preload="metadata" poster="assets/img/s03_dana.webp?v=0c6420790049" aria-hidden="true" tabindex="-1"><source src="assets/video/s03_dana.mp4?v=0c6420790049" type="video/mp4"></video><button type="button" class="gv-motion" aria-label="Pause background video"><svg class="gv-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg><svg class="gv-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></button>':'')+
       '</div><figcaption><b class="gv-name">'+p.name+'</b><span class="gv-phrase">'+p.phrase+'</span></figcaption></figure>';
   }).join('')+'</div>'+
   '<div class="gv-right"><p class="si left gv-ins ci" data-k="s03_4" aria-hidden="true">'+icon('tap','tap')+'Select each tile, in order</p>'+
@@ -275,11 +310,13 @@ P.register('s04',{render:function(el,s,d){
           '<span class="medallion">'+icon(c.icon)+'</span>'+
           '<span class="frontaction">'+icon('plus')+'</span>'+
         '</span>'+
-        '<span class="face backface">'+
-          '<span class="backicon" aria-hidden="true">'+icon(c.icon)+'</span>'+
-          T('span','ct',c.segs[0])+
-          '<span class="backrule" aria-hidden="true"></span>'+
-          '<span class="cbody">'+body+'</span>'+
+        '<span class="face backface with-img">'+
+          '<span class="backphoto"><img src="'+imgSrc(c.img)+'" alt="'+esc(c.alt)+'"></span>'+
+          '<span class="backpad">'+
+            T('span','ct',c.segs[0])+
+            '<span class="backrule" aria-hidden="true"></span>'+
+            '<span class="cbody">'+body+'</span>'+
+          '</span>'+
         '</span>'+
       '</span>'+
       '<span class="cbadge" aria-hidden="true"></span>'+
@@ -359,7 +396,7 @@ P.register('s05',{render:function(el,s,d){
   '<div class="persp-grid">'+
    '<figure class="persp-fig ci" data-k="'+a[0].k+'" aria-hidden="true">'+
      '<div class="frame goldframe" aria-hidden="true"></div>'+
-     '<div class="photo"><img src="assets/img/paul_study.webp?v=1578dfcbe35b" alt="A sunlit study table with classic navy and cream hardcover books, an open journal, a gold fountain pen, and a brass compass"></div>'+
+     '<div class="photo"><img src="assets/img/paul_study.webp?v=0c6420790049" alt="A sunlit study table with classic navy and cream hardcover books, an open journal, a gold fountain pen, and a brass compass">'+vidHTML('s05_study.mp4','paul_study.webp')+'</div>'+
      '<button type="button" class="reslink ci" data-k="'+a[3].k+'" aria-hidden="true">'+icon('play')+'<span>Open full welcome videos in Resources</span></button>'+
    '</figure>'+
    '<div class="persp-r">'+
@@ -379,7 +416,7 @@ P.register('s05',{render:function(el,s,d){
    '</div>'+
   '</div>'+
  '</div>';
- var pills=$$('.rpill',el),resBtn=$('.reslink',el);
+ var pills=$$('.rpill',el),resBtn=$('.reslink',el),syncV=wireVideo(el,function(){return $('.persp-fig',el).classList.contains('on');});
  resBtn.addEventListener('click',function(){if(P.openResources)P.openResources();});
  function mark(){
    pills.forEach(function(b,j){
@@ -403,10 +440,10 @@ P.register('s05',{render:function(el,s,d){
    });
  });
  return function(){
-   if(s.done){restore(el,a);s.data.introDone=true;if(s.data.pick!=null)reveal(el,d.goals[s.data.pick].fb.k);mark();return;}
+   if(s.done){restore(el,a);s.data.introDone=true;if(s.data.pick!=null)reveal(el,d.goals[s.data.pick].fb.k);mark();syncV();return;}
    if(s.data.introDone){restore(el,a);mark();return;}
    P.resetNext=function(){hide(el,keys(a));};
-   P.run(a,function(i,g){reveal(el,g.k);},function(){s.data.introDone=true;mark();if(pills[0])pills[0].focus({preventScroll:true});});
+   P.run(a,function(i,g){reveal(el,g.k);if(i===0)syncV();},function(){s.data.introDone=true;mark();syncV();if(pills[0])pills[0].focus({preventScroll:true});});
  };
 }});
 
@@ -446,7 +483,7 @@ P.register('s06',{render:function(el,s,d){
    });
    if(cur){
      card.hidden=false;
-     card.textContent=cur.text;
+     card.innerHTML='<img class="scard-img" src="'+imgSrc(cur.img)+'" alt="'+esc(cur.alt)+'"><span>'+esc(cur.text)+'</span>';
      card.classList.toggle('selected',selected);
      card.setAttribute('aria-disabled',(!s.data.introDone||P.busy)?'true':'false');
      card.setAttribute('aria-label','Statement: '+cur.text+'. Drag or select a category below.');
@@ -520,8 +557,8 @@ P.register('s07',{render:function(el,s,d){
   '</div>'+
   '<div class="road-panel">'+d.stops.map(function(st,j){
     return '<div class="rdetail" data-j="'+j+'" hidden>'+
-      '<div class="rdnum">Part '+st.num+'</div>'+
-      '<div>'+T('h2','rdttl',st.segs[0])+T('p','rdbody',st.segs[1])+'</div>'+
+      '<figure class="rdphoto"><img src="'+imgSrc(st.img)+'" alt="'+esc(st.alt)+'"></figure>'+
+      '<div class="rdtxt"><span class="rdnum">Part '+st.num+'</span>'+T('h2','rdttl',st.segs[0])+T('p','rdbody',st.segs[1])+'</div>'+
     '</div>';
   }).join('')+'</div>'+
  '</div>';
@@ -577,7 +614,7 @@ function registerScenario(id){
     '<div class="scen-l">'+
       '<figure class="scen-photo ci" data-k="'+a[0].k+'" aria-hidden="true">'+
         '<div class="frame goldframe" aria-hidden="true"></div>'+
-        '<div class="photo"><img class="p-think" src="assets/img/'+who+'_think.webp" alt="'+altThink+'"><img class="p-happy" src="assets/img/'+who+'_happy.webp" alt="'+altHappy+'"></div>'+
+        '<div class="photo"><img class="p-think" src="assets/img/'+who+'_think.webp" alt="'+altThink+'">'+vidHTML((who==='omar'?'s11_omar.mp4':'s08_dana.mp4'),who+'_think.webp')+'<img class="p-happy" src="assets/img/'+who+'_happy.webp" alt="'+altHappy+'"></div>'+
       '</figure>'+
       '<div class="speech ci" data-k="'+a[1].k+'" aria-hidden="true">'+
         '<span class="sp-name">'+name+'</span>'+
@@ -598,11 +635,11 @@ function registerScenario(id){
     '</div>'+
    '</div>'+
   '</div>';
-  var photo=$('.scen-photo',el),optsBox=$('.scen-opts',el),opts=$$('.sopt',el),fbBox=$('.scen-fb',el);
+  var photo=$('.scen-photo',el),optsBox=$('.scen-opts',el),opts=$$('.sopt',el),fbBox=$('.scen-fb',el),syncV=wireVideo(el,function(){return photo.classList.contains('on')&&!photo.classList.contains('happy');});
   function showOptions(){optsBox.classList.add('on');}
   function mark(){
     var solved=!!s.data.solved;
-    photo.classList.toggle('happy',solved);
+    photo.classList.toggle('happy',solved);syncV();
     opts.forEach(function(b,j){
       var picked=s.data.pick===j;
       b.classList.toggle('picked',picked);
@@ -644,7 +681,7 @@ function registerScenario(id){
     }
     if(s.data.introDone){restore(el,a);showOptions();mark();return;}
     P.resetNext=function(){hide(el,keys(a));optsBox.classList.remove('on');};
-    P.run(a,function(i,g){reveal(el,g.k);},function(){s.data.introDone=true;showOptions();mark();if(opts[0])opts[0].focus({preventScroll:true});});
+    P.run(a,function(i,g){reveal(el,g.k);if(i===0)syncV();},function(){s.data.introDone=true;showOptions();mark();if(opts[0])opts[0].focus({preventScroll:true});});
   };
  }});
 }
@@ -658,8 +695,8 @@ P.register('s09',{render:function(el,s,d){
   '<div class="ambient ambient-c" aria-hidden="true"></div>'+
   '<div class="slhead compact">'+T('h1','sh',a[0])+'<p class="si ci" data-k="'+a[1].k+'" aria-hidden="true">'+icon('tap','tap')+esc(a[1].o)+'</p></div>'+
   '<div class="tool-grid">'+
-   '<div class="desk-board" role="region" aria-label="Study toolkit board">'+
-     '<div class="desk-grid-bg" aria-hidden="true"></div>'+
+   '<div class="desk-board photo-desk" role="region" aria-label="Photographic study desk with five interactive toolkit objects">'+
+     '<img class="desk-photo" src="assets/img/s09_desk.webp?v=0c6420790049" alt="Overhead photograph of a sunlit oak study desk with a laptop, flashcards, quiz checklist, tablet playing a class recording with headphones, and a smartphone on a brass stand">'+
      d.spots.map(function(sp,j){
        return '<button type="button" class="hspot" data-j="'+j+'" style="left:'+sp.x+'%;top:'+sp.y+'%" aria-disabled="true" aria-label="Hotspot '+sp.num+': '+esc(sp.title)+'">'+
          '<span class="hpulse" aria-hidden="true"></span>'+
@@ -738,17 +775,18 @@ P.register('s10',{render:function(el,s,d){
      '<div class="cycle-panel">'+
        '<div class="cycle-empty">Select Step 1 (Watch) to explore the routine.</div>'+
        d.steps.map(function(st,j){
-         return '<div class="cdetail" data-j="'+j+'" hidden>'+
-           '<span class="cdstep">Step '+st.num+' of 3</span>'+
+         return '<div class="cdetail with-photo" data-j="'+j+'" hidden>'+
+           '<figure class="cdphoto"><img src="'+imgSrc(st.img)+'" alt="'+esc(st.alt)+'"></figure>'+
+           '<div class="cdtxt"><span class="cdstep">Step '+st.num+' of 3</span>'+
            T('h2','cdttl',st.segs[0])+
-           T('p','cdbody',st.segs[1])+
+           T('p','cdbody',st.segs[1])+'</div>'+
          '</div>';
        }).join('')+
      '</div>'+
      '<div class="pdf-card ci" data-k="'+d.pdf.k+'" aria-hidden="true">'+
        '<span class="pdf-ic">'+icon('dl')+'</span>'+
        '<div><b>My Sovereignty 101 Study Plan</b><p>'+esc(d.pdf.o)+'</p></div>'+
-       '<a class="pdf-btn" href="assets/docs/My_Sovereignty_101_Study_Plan.pdf?v=1578dfcbe35b" download="My_Sovereignty_101_Study_Plan.pdf">Download PDF</a>'+
+       '<a class="pdf-btn" href="assets/docs/My_Sovereignty_101_Study_Plan.pdf?v=0c6420790049" download="My_Sovereignty_101_Study_Plan.pdf">Download PDF</a>'+
      '</div>'+
    '</div>'+
   '</div>'+
@@ -807,7 +845,7 @@ P.register('s12',{render:function(el,s,d){
    }).join('')+'</div>'+
    '<div class="mcol"><div class="mcol-h">Creditor Academy Tool</div>'+toolOrder.map(function(idx){
      var p=d.pairs[idx];
-     return '<button type="button" class="mtool" data-id="'+p.id+'" aria-disabled="true"><b>'+esc(p.tool)+'</b><span class="mhit"></span></button>';
+     return '<button type="button" class="mtool with-thumb" data-id="'+p.id+'" aria-disabled="true"><img class="mthumb" src="'+imgSrc(p.img)+'" alt="'+esc(p.alt)+'"><span class="mtool-txt"><b>'+esc(p.tool)+'</b><span class="mhit"></span></span></button>';
    }).join('')+'</div>'+
   '</div>'+
   '<div class="match-fb" aria-live="polite"></div>'+
@@ -881,20 +919,25 @@ P.register('s12',{render:function(el,s,d){
 ['s13','s14','s15','s16','s17'].forEach(function(qid){
  P.register(qid,{render:function(el,s,d){
   var a=d.intro;
-  el.innerHTML='<div class="cv quiz-cv">'+
+  el.innerHTML='<div class="cv quiz-cv with-photo">'+
    '<div class="ambient ambient-c" aria-hidden="true"></div>'+
    '<div class="qmeta ci" data-k="'+a[0].k+'" aria-hidden="true"><span class="qpill">Question '+d.qnum+' of 5</span><span class="qobj">'+esc(d.obj)+'</span><span class="qpass">80% to pass</span></div>'+
-   T('h1','qstem',a[1])+
-   '<div class="qopts" role="radiogroup" aria-label="Answer choices">'+d.opts.map(function(o,j){
-     return '<button type="button" class="qopt" role="radio" aria-checked="false" data-j="'+j+'" aria-disabled="true">'+
-       '<span class="qlet">'+String.fromCharCode(65+j)+'</span>'+
-       '<span class="qtxt">'+esc(o.t)+'</span>'+
-       '<span class="qmark"></span>'+
-     '</button>';
-   }).join('')+'</div>'+
-   '<div class="qfoot">'+
-     '<button type="button" class="qsub" aria-disabled="true">Submit Answer</button>'+
-     '<div class="qfb" hidden aria-live="polite"></div>'+
+   '<div class="qgrid">'+
+     '<figure class="qphoto ci" data-k="'+a[1].k+'" aria-hidden="true"><img src="'+imgSrc(d.img)+'" alt="'+esc(d.alt)+'"></figure>'+
+     '<div class="qmain">'+
+       T('h1','qstem',a[1])+
+       '<div class="qopts" role="radiogroup" aria-label="Answer choices">'+d.opts.map(function(o,j){
+         return '<button type="button" class="qopt" role="radio" aria-checked="false" data-j="'+j+'" aria-disabled="true">'+
+           '<span class="qlet">'+String.fromCharCode(65+j)+'</span>'+
+           '<span class="qtxt">'+esc(o.t)+'</span>'+
+           '<span class="qmark"></span>'+
+         '</button>';
+       }).join('')+'</div>'+
+       '<div class="qfoot">'+
+         '<button type="button" class="qsub" aria-disabled="true">Submit Answer</button>'+
+         '<div class="qfb" hidden aria-live="polite"></div>'+
+       '</div>'+
+     '</div>'+
    '</div>'+
   '</div>';
   var optsBox=$('.qopts',el),opts=$$('.qopt',el),sub=$('.qsub',el),fb=$('.qfb',el);
@@ -975,8 +1018,8 @@ P.register('s18',{render:function(el,s,d){
      T('p','res-p subtle',seq[2])+
      (passed?(
        '<div class="duo-mini ci" data-k="'+seq[1].k+'" aria-hidden="true">'+
-         '<figure><img src="assets/img/dana_happy.webp?v=1578dfcbe35b" alt="Dana smiling with her phone and notebook"><figcaption>Dana is exploring Law and Consent.</figcaption></figure>'+
-         '<figure><img src="assets/img/omar_happy.webp?v=1578dfcbe35b" alt="Omar smiling with his weekly study planner"><figcaption>Omar has his Sunday study hour ready.</figcaption></figure>'+
+         '<figure><img src="assets/img/dana_happy.webp?v=0c6420790049" alt="Dana smiling with her phone and notebook"><figcaption>Dana is exploring Law and Consent.</figcaption></figure>'+
+         '<figure><img src="assets/img/omar_happy.webp?v=0c6420790049" alt="Omar smiling with his weekly study planner"><figcaption>Omar has his Sunday study hour ready.</figcaption></figure>'+
        '</div>'+
        '<div class="conf-box ci" data-k="'+seq[2].k+'" aria-hidden="true">'+
          '<span class="conf-lbl">How confident do you feel starting Module 2?</span>'+

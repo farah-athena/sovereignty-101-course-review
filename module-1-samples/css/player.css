@@ -1,8 +1,8 @@
-@font-face{font-family:Poppins;src:url(../assets/fonts/Poppins-Regular.ttf?v=1578dfcbe35b);font-weight:400;font-display:swap}
-@font-face{font-family:Poppins;src:url(../assets/fonts/Poppins-Medium.ttf?v=1578dfcbe35b);font-weight:500;font-display:swap}
-@font-face{font-family:Poppins;src:url(../assets/fonts/Poppins-SemiBold.ttf?v=1578dfcbe35b);font-weight:600;font-display:swap}
-@font-face{font-family:Poppins;src:url(../assets/fonts/Poppins-Bold.ttf?v=1578dfcbe35b);font-weight:700;font-display:swap}
-@font-face{font-family:Fraunces;src:url(../assets/fonts/Fraunces.ttf?v=1578dfcbe35b);font-weight:300 900;font-display:swap}
+@font-face{font-family:Poppins;src:url(../assets/fonts/Poppins-Regular.ttf?v=0c6420790049);font-weight:400;font-display:swap}
+@font-face{font-family:Poppins;src:url(../assets/fonts/Poppins-Medium.ttf?v=0c6420790049);font-weight:500;font-display:swap}
+@font-face{font-family:Poppins;src:url(../assets/fonts/Poppins-SemiBold.ttf?v=0c6420790049);font-weight:600;font-display:swap}
+@font-face{font-family:Poppins;src:url(../assets/fonts/Poppins-Bold.ttf?v=0c6420790049);font-weight:700;font-display:swap}
+@font-face{font-family:Fraunces;src:url(../assets/fonts/Fraunces.ttf?v=0c6420790049);font-weight:300 900;font-display:swap}
 :root{--bg:#FAF7F2;--paper:#FFFFFF;--ink:#1B2433;--navy:#0B1B33;--navy2:#16305A;--mut:#4A5568;--gold:#E0B44A;--gold2:#F3D27A;--golddk:#7A5A12;--line:#E3DCCF;--ok:#1E7B53;--okbg:#E7F5EE;--err:#B3261E;--lock:#3D4A5F;--lockbg:#EEF0F4;--focus:#1F5FBF;--hd:Poppins,"Segoe UI",Arial,sans-serif;--ser:Fraunces,Georgia,serif;--padx:0px;--pady:0px}
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);font-family:var(--hd);color:var(--ink)}
