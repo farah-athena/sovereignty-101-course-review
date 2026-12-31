@@ -31,7 +31,7 @@ P.register('s01',{render:function(el,s,d){
    T('p','wnote',a[5])+
    '<div class="startrow ci" data-k="s01_start" aria-hidden="true"><button type="button" class="startbtn" aria-disabled="true" aria-label="Start"><span>Start</span><span class="startarrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="startsheen" aria-hidden="true"></span></button><span class="starttext">'+esc(C.clips.s01_start)+'</span></div>'+
   '</div>'+
-  '<figure class="wr"><div class="frame goldframe" aria-hidden="true"></div><div class="frame thinframe" aria-hidden="true"></div><div class="photo"><img src="assets/img/welcome_desk.webp" alt="An open notebook with handwritten notes and a fountain pen on a sunlit wooden desk, beside a cup of tea and a closed navy notebook"><span class="sheen" aria-hidden="true"></span></div></figure>'+
+  '<figure class="wr"><div class="frame goldframe" aria-hidden="true"></div><div class="frame thinframe" aria-hidden="true"></div><div class="photo"><img src="assets/img/welcome_desk.webp?v=8400183399c1" alt="An open notebook with handwritten notes and a fountain pen on a sunlit wooden desk, beside a cup of tea and a closed navy notebook"><span class="sheen" aria-hidden="true"></span></div></figure>'+
  '</div>';
  var wr=$('.wr',el),btn=$('.startbtn',el),row=$('.startrow',el);
  function setButton(enabled){btn.setAttribute('aria-disabled',enabled?'false':'true');btn.classList.toggle('unlocked',enabled);}
@@ -155,12 +155,10 @@ b.setAttribute('aria-label','Card '+(j+1)+(v?', visited. '+spoken+' Replay card.
        var tk=P.token;
        timer=setInterval(function(){
          if(tk!==P.token){clearInterval(timer);return;}
-         if(P.au.src.indexOf('assets/audio/'+a[1].k+'.mp3')!==-1){
-           var f=P.au.currentTime/C.durations[a[1].k];
+         var f=P.clipProgress(a[1].k);
            if(f>.30)showCard(1);
            if(f>.60)showCard(2);
-         }
-       },60);
+},60);
      }
    },function(){
      clearInterval(timer);
@@ -169,5 +167,33 @@ b.setAttribute('aria-label','Card '+(j+1)+(v?', visited. '+spoken+' Replay card.
    });
  };
 }});
+P.syncSeek=function(list,i,visible){
+ var root=$$('#slide > .sl').filter(function(x){return !x.inert;}).pop();
+ if(!root)return;
+ list.forEach(function(g,j){
+   var on=j<i||(j===i&&visible);
+   $$('[data-k]',root).forEach(function(x){
+     if(x.getAttribute('data-k')===g.k){x.classList.toggle('on',on);x.setAttribute('aria-hidden',on?'false':'true');}
+   });
+   if(g.k==='s01_1'){var wr=$('.wr',root);if(wr)wr.classList.toggle('on',on);}
+   if(g.k==='end')root.classList.toggle('revealed',on);
+   if(g.k==='s04_2'){
+     $$('.cardwrap',root).forEach(function(w,idx){
+       if(!stSlider().data.introDone)w.classList.toggle('on',on&&idx===0);
+     });
+   }
+ });
+ function stSlider(){return P.st(P.i);}
+ // S04 intro interval must be recreated if seeking forward into its instruction.
+ if(list.some(function(g){return g.k==='s04_2';})&&root.classList.contains('s-cards')){
+   var existing=root._seekTimer;clearInterval(existing);
+   root._seekTimer=setInterval(function(){
+     if(!root.isConnected||root.inert||P.st(1).data.introDone){clearInterval(root._seekTimer);return;}
+     var f=P.clipProgress('s04_2');
+     $$('.cardwrap',root).forEach(function(w,idx){if((idx===1&&f>.30)||(idx===2&&f>.60))w.classList.add('on');});
+   },60);
+ }
+};
+
 P.start();
 })();

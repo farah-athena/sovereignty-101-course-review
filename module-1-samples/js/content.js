@@ -189,5 +189,6 @@ window.CONTENT={
    ],
    "close": []
   }
- ]
+ ],
+ "version": "8400183399c1"
 };
