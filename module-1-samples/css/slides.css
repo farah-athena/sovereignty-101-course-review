@@ -491,3 +491,82 @@ svg.tap{width:20px;height:20px;flex:none;color:var(--golddk)}
 .match-fb{bottom:54px}
 
 .tick path{stroke:#fff;stroke-width:3.4;stroke-dasharray:none;stroke-dashoffset:0;animation:none}
+
+/* ---------- S03 v2: photographic character heroes and expanding outcome tiles ---------- */
+.gv-head{position:absolute;left:76px;right:76px;top:18px;text-align:center}
+.gv-head .sh{font-size:38px}
+.gv-people{position:absolute;left:76px;top:88px;width:594px;height:444px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.gv-person{position:relative;margin:0;display:flex;flex-direction:column;gap:12px}
+.gv-photo{position:relative;flex:1;overflow:hidden;border-radius:144px 144px 22px 22px;background:#eee5d2;box-shadow:0 18px 36px rgba(11,27,51,.13);border:1px solid #fff}
+.gv-photo:after{content:"";position:absolute;inset:9px;border:1px solid rgba(255,255,255,.72);border-radius:135px 135px 14px 14px;pointer-events:none}
+.gv-photo img,.gv-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.gv-dana img,.gv-video{object-position:67% 30%}
+.gv-omar img{object-position:67% 30%}
+.gv-video{opacity:0;transition:opacity .6s}
+.gv-video.ready{opacity:1}
+.gv-person figcaption{height:48px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;text-align:center}
+.gv-person figcaption b{font-family:var(--ser);font-size:24px;font-weight:500;line-height:1.05;color:var(--navy)}
+.gv-person figcaption span{font-size:15px;line-height:1.3;color:var(--ink)}
+.gv-motion{position:absolute;z-index:3;right:17px;bottom:17px;width:36px;height:36px;border-radius:50%;border:1px solid rgba(11,27,51,.2);background:rgba(255,255,255,.94);color:var(--navy);display:grid;place-items:center;padding:0;box-shadow:0 4px 12px rgba(11,27,51,.12)}
+.gv-motion svg{width:17px;height:17px;stroke-width:2.5}
+.gv-motion .gv-play{display:none;fill:currentColor;stroke:none}
+.gv-motion.stopped .gv-pause{display:none}
+.gv-motion.stopped .gv-play{display:block}
+.gv-right{position:absolute;left:708px;right:76px;top:88px;bottom:24px;display:flex;flex-direction:column}
+.gv-ins{height:26px;margin:0 0 14px;flex:none}
+.gv-tiles{flex:1;display:flex;flex-direction:column;gap:12px;min-height:0}
+.gv-wrap{position:relative;flex:1 1 0;min-height:0;perspective:1200px;transition:flex-grow .75s var(--ease),opacity .65s var(--ease),transform .8s var(--ease),visibility 0s}
+.gv-wrap:not(.on){transition:flex-grow .75s var(--ease),opacity .65s var(--ease),transform .8s var(--ease),visibility 0s linear .65s}
+.gv-wrap.expanded{flex-grow:2.25}
+.gv-tile{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:transparent;border-radius:20px;text-align:left;transform-style:preserve-3d}
+.gv-flip{position:absolute;inset:0;display:block;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.22,.8,.2,1)}
+.gv-tile.flipped .gv-flip{transform:rotateY(180deg)}
+.gv-face{position:absolute;inset:0;display:flex;border-radius:20px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;border:1px solid #e1d5bd;background:linear-gradient(135deg,#fff 0%,#fffdf7 65%,#faf1df 100%);box-shadow:0 10px 24px rgba(11,27,51,.07)}
+.gv-front{align-items:center;gap:16px;padding:0 22px}
+.gv-back{transform:rotateY(180deg);flex-direction:column;justify-content:center;gap:18px;padding:24px 26px;border-color:#c9a64f;background:linear-gradient(140deg,#fff 0%,#fffaf0 100%);box-shadow:0 16px 32px rgba(11,27,51,.13),0 0 0 3px rgba(224,180,74,.18)}
+.gv-back:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#c9a344,#efd58e,#c9a344)}
+.gv-backhead{display:flex;align-items:center;gap:16px;width:100%}
+.gv-ic{width:46px;height:46px;flex:none;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#fff,#f4e6c5);border:1px solid #d8bd80;color:var(--navy2)}
+.gv-ic svg{width:25px;height:25px;stroke-width:1.5}
+.gv-title{flex:1;font-family:var(--ser);font-size:24px;font-weight:500;line-height:1.15;color:var(--navy)}
+.gv-status{width:32px;height:32px;flex:none;display:grid;place-items:center}
+.gv-status .tick,.gv-status .tick svg{width:32px;height:32px}
+.gv-open{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:var(--navy)}
+.gv-open svg{width:17px;height:17px}
+.gv-outcome{display:block;font-family:var(--ser);font-size:22px;line-height:1.35;color:var(--ink)}
+.gv-tile.next .gv-front{border-color:#b99743;box-shadow:0 0 0 3px rgba(224,180,74,.22),0 12px 26px rgba(11,27,51,.1)}
+.gv-tile.locked .gv-front{background:#f5f2eb;box-shadow:none}
+.gv-tile.locked .gv-ic{background:#efede7;border-color:#d5d2ca;color:#596273}
+.gv-tile.locked .gv-title{color:#465064}
+.gv-tile.locked{cursor:default}
+.gv-tile:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+.gv-tile.visited .gv-front{border-color:#bfd6c8}
+.gv-tile[aria-disabled=false]:hover .gv-front{border-color:var(--navy2)}
+
+/* ---------- Player-wide reserved space for completion cue and captions ---------- */
+#slide{bottom:122px}
+.cv{transform:scale(var(--cvscale,1));transform-origin:0 0}
+#cue{bottom:77px;padding:4px 18px 4px 5px;line-height:1.3;white-space:nowrap}
+#cc,#cc.up{bottom:75px;width:max-content;max-width:1232px;padding:4px 18px;border-radius:10px;font-size:15px;line-height:1.25;text-align:center}
+#cue.on:before{inset:-2px}
+@media(prefers-reduced-motion:reduce){
+ .gv-wrap,.gv-flip,.gv-video{transition:none!important}
+}
+
+/* S03 v2 spacing adjustments */
+.gv-head{left:70px;right:auto;width:530px;top:24px;text-align:left}
+.gv-people{left:70px;width:530px;gap:16px}
+.gv-photo{border-radius:129px 129px 22px 22px}
+.gv-photo:after{border-radius:120px 120px 14px 14px}
+.gv-right{left:634px;right:70px}
+.gv-ins{position:absolute;left:0;right:0;top:-57px;height:30px;margin:0}
+.gv-tiles{gap:10px}
+.gv-wrap.expanded{flex-grow:3.55}
+.gv-back{justify-content:center;gap:14px;padding:20px 26px}
+.gv-backhead,.gv-outcome{flex:none}
+.gv-outcome{font-size:23px;line-height:1.32}
+.gv-front{padding:0 18px;gap:14px}
+.gv-ic{width:42px;height:42px}
+.gv-title{font-size:23px}
+.gv-person figcaption b,.gv-person figcaption span{display:block;transition:opacity .4s,visibility 0s}
+.gv-person figcaption b:not(.on),.gv-person figcaption span:not(.on){opacity:0;visibility:hidden}

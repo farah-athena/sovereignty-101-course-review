@@ -14,7 +14,7 @@ function st(i){var id=C.slides[i].id;return P.state[id]||(P.state[id]={heard:{},
 /* ---------- responsive fit: fill the frame, no dead space ---------- */
 function fit(){var vw=window.innerWidth,vh=window.innerHeight;var s=Math.min(vw/1280,vh/720);var W=vw/s,Hh=vh/s;
  stage.style.width=W+'px';stage.style.height=Hh+'px';stage.style.transform='scale('+s+')';
- var area=Hh-98-70;stage.style.setProperty('--padx',((W-1280)/2)+'px');stage.style.setProperty('--pady',Math.max(0,(area-556)/2)+'px');P.scale=s;}
+ var area=Hh-98-122,cs=Math.min(1,area/556);stage.style.setProperty('--cvscale',String(cs));stage.style.setProperty('--padx',((W-1280*cs)/2)+'px');stage.style.setProperty('--pady',Math.max(0,(area-556*cs)/2)+'px');P.scale=s;}
 window.addEventListener('resize',fit);fit();
 /* ---------- narration engine: ONE audio element, caption-synced sentence segments, seekable ---------- */
 var E=null;

@@ -46,7 +46,7 @@ P.register('s01',{render:function(el,s,d){
    T('p','wnote',a[5])+
    '<div class="startrow ci" data-k="s01_start" aria-hidden="true"><button type="button" class="startbtn" aria-disabled="true" aria-label="Start"><span>Start</span><span class="startarrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="startsheen" aria-hidden="true"></span></button><span class="starttext">'+esc(C.clips.s01_start)+'</span></div>'+
   '</div>'+
-  '<figure class="wr"><div class="frame goldframe" aria-hidden="true"></div><div class="frame thinframe" aria-hidden="true"></div><div class="photo"><img src="assets/img/welcome_desk.webp?v=f677330f4083" alt="An open notebook with handwritten notes and a fountain pen on a sunlit wooden desk, beside a cup of tea and a closed navy notebook"><span class="sheen" aria-hidden="true"></span></div></figure>'+
+  '<figure class="wr"><div class="frame goldframe" aria-hidden="true"></div><div class="frame thinframe" aria-hidden="true"></div><div class="photo"><img src="assets/img/welcome_desk.webp?v=1578dfcbe35b" alt="An open notebook with handwritten notes and a fountain pen on a sunlit wooden desk, beside a cup of tea and a closed navy notebook"><span class="sheen" aria-hidden="true"></span></div></figure>'+
  '</div>';
  var wr=$('.wr',el),btn=$('.startbtn',el);
  function setButton(enabled){btn.setAttribute('aria-disabled',enabled?'false':'true');btn.classList.toggle('unlocked',enabled);}
@@ -125,53 +125,137 @@ P.register('s02',{render:function(el,s,d){
 /* ---------- S03 Meet Dana & Omar — Module Goals ---------- */
 P.register('s03',{render:function(el,s,d){
  var a=d.intro;
- el.innerHTML='<div class="cv goals-cv">'+
+ var by={};a.forEach(function(g){by[g.k]=g;});
+ var reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+ var people=[
+  {k:'s03_2',name:'Dana',phrase:'Where to begin?',img:'s03_dana',alt:'Dana holding her phone and looking thoughtfully toward a sunlit window',cls:'dana'},
+  {k:'s03_3',name:'Omar',phrase:'One hour a week',img:'s03_omar',alt:'Omar seated at a sunlit table with an open weekly planner and an alarm clock',cls:'omar'}
+ ];
+ el.innerHTML='<div class="cv gv">'+
   '<div class="ambient ambient-c" aria-hidden="true"></div>'+
-  '<div class="slhead compact">'+T('h1','sh',a[0])+'</div>'+
-  '<div class="duo-row">'+
-   '<article class="persona ci" data-k="'+a[1].k+'" aria-hidden="true"><img src="assets/img/dana_think.webp?v=f677330f4083" alt="Dana looking thoughtfully at her phone beside a notebook"><div><b>Dana</b><p>'+esc(a[1].o)+'</p></div></article>'+
-   '<article class="persona ci" data-k="'+a[2].k+'" aria-hidden="true"><img src="assets/img/omar_think.webp?v=f677330f4083" alt="Omar seated at his sunlit study desk looking at his weekly planner and laptop"><div><b>Omar</b><p>'+esc(a[2].o)+'</p></div></article>'+
-  '</div>'+
-  '<p class="si ci" data-k="'+a[3].k+'" aria-hidden="true">'+icon('tap','tap')+esc(a[3].o)+'</p>'+
-  '<div class="goals-grid">'+d.goals.map(function(g,j){
-    return '<button type="button" class="gcard" data-j="'+j+'" aria-disabled="true" aria-label="Goal '+(j+1)+': '+esc(g.title)+'">'+
-      '<div class="ghead"><span class="gic">'+icon(g.icon)+'</span><span class="gttl">'+esc(g.title)+'</span><span class="gbadge"></span></div>'+
-      '<p class="gtext ci" data-k="'+g.segs[0].k+'" aria-hidden="true">'+esc(g.segs[0].o)+'</p>'+
-    '</button>';
+  '<div class="gv-head">'+ '<h1 class="sh ci" data-k="s03_1" aria-hidden="true">Meet Dana and Omar</h1></div>'+
+  '<div class="gv-people">'+people.map(function(p,j){
+    return '<figure class="gv-person gv-'+p.cls+' ci" data-k="'+p.k+'" aria-hidden="true">'+
+      '<div class="gv-photo"><img src="assets/img/'+p.img+'.webp" alt="'+esc(p.alt)+'">'+
+      (j===0?'<video class="gv-video" muted loop playsinline preload="metadata" poster="assets/img/s03_dana.webp?v=1578dfcbe35b" aria-hidden="true" tabindex="-1"><source src="assets/video/s03_dana.mp4?v=1578dfcbe35b" type="video/mp4"></video><button type="button" class="gv-motion" aria-label="Pause background video"><svg class="gv-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg><svg class="gv-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></button>':'')+
+      '</div><figcaption><b class="gv-name">'+p.name+'</b><span class="gv-phrase">'+p.phrase+'</span></figcaption></figure>';
   }).join('')+'</div>'+
- '</div>';
- var btns=$$('.gcard',el);
+  '<div class="gv-right"><p class="si left gv-ins ci" data-k="s03_4" aria-hidden="true">'+icon('tap','tap')+'Select each tile, in order</p>'+
+  '<div class="gv-tiles">'+d.goals.map(function(g,j){
+    var o=g.segs[0];
+    return '<div class="gv-wrap ci" data-k="'+g.label.k+'" aria-hidden="true">'+
+     '<button type="button" class="gv-tile" data-j="'+j+'" aria-disabled="true" aria-expanded="false" aria-describedby="gv-out-'+j+'" aria-label="'+esc(g.title)+'">'+
+      '<span class="gv-flip">'+
+       '<span class="gv-face gv-front" aria-hidden="true"><span class="gv-ic">'+icon(g.icon)+'</span><span class="gv-title">'+esc(g.title)+'</span><span class="gv-status"></span></span>'+
+       '<span class="gv-face gv-back" aria-hidden="true"><span class="gv-backhead"><span class="gv-ic">'+icon(g.icon)+'</span><span class="gv-title">'+esc(g.title)+'</span><span class="gv-status"></span></span><span class="gv-outcome ci" id="gv-out-'+j+'" data-k="'+o.k+'" aria-hidden="true">'+esc(o.o)+'</span></span>'+
+      '</span></button></div>';
+  }).join('')+'</div></div></div>';
+
+ var btns=$$('.gv-tile',el),wraps=$$('.gv-wrap',el);
+ var video=$('.gv-video',el),motion=$('.gv-motion',el);
+ video.muted=true;video.defaultMuted=true;
+ var userPaused=false;
+ function motionUI(){
+   var stopped=video.paused;
+   motion.classList.toggle('stopped',stopped);
+   motion.setAttribute('aria-label',stopped?'Play background video':'Pause background video');
+   video.classList.toggle('ready',!video.paused||video.currentTime>0);
+ }
+ function updateMotion(){
+   if(!el.isConnected||el.inert){video.pause();return;}
+   var shown=$('.gv-dana',el).classList.contains('on');
+   if(shown&&!userPaused&&!reduced.matches&&!document.hidden){
+     var pr=video.play();if(pr&&pr.catch)pr.catch(function(){motionUI();});
+   }else video.pause();
+   motionUI();
+ }
+ motion.addEventListener('click',function(){
+   if(video.paused){
+     userPaused=false;
+     var pr=video.play();if(pr&&pr.catch)pr.catch(function(){});
+   }else{userPaused=true;video.pause();}
+ });
+ video.addEventListener('play',motionUI);video.addEventListener('pause',motionUI);
+ function onReduced(){updateMotion();}
+ reduced.addEventListener('change',onReduced);
+ document.addEventListener('visibilitychange',onReduced);
+ var cleanup=setInterval(function(){
+   if(!el.isConnected||el.inert){
+     video.pause();
+     if(!el.isConnected){clearInterval(cleanup);reduced.removeEventListener('change',onReduced);document.removeEventListener('visibilitychange',onReduced);}
+   }
+ },200);
+
  function mark(){
-   btns.forEach(function(b,j){
-     var avail=s.data.introDone&&(j===0||!!s.heard[j-1]);
-     var vis=!!s.heard[j];
+   wraps.forEach(function(w,j){
+     var shown=w.classList.contains('on');
+     w.inert=!shown;
+     var expanded=s.data.active===j;
+     w.classList.toggle('expanded',expanded);
+     var b=btns[j],avail=!!s.data.introDone&&(j===0||!!s.heard[j-1]),vis=!!s.heard[j];
      b.classList.toggle('locked',!avail);
-     b.classList.toggle('open',!!s.vis[j]);
+     b.classList.toggle('next',avail&&!vis);
      b.classList.toggle('visited',vis);
+     b.classList.toggle('flipped',expanded);
+     b.setAttribute('aria-expanded',expanded?'true':'false');
      b.setAttribute('aria-disabled',(!avail||P.busy)?'true':'false');
-     b.setAttribute('aria-label','Goal '+(j+1)+': '+d.goals[j].title+(vis?', completed':(avail?'':', locked')));
-     $('.gbadge',b).innerHTML=vis?tickSVG():(avail?'':'<span class="lki" aria-hidden="true">'+icon('lock')+'</span>');
+     b.tabIndex=shown?0:-1;
+     b.setAttribute('aria-label',d.goals[j].title+(vis?', completed':(avail?'':', locked')));
+     var state=vis?'visited':(avail?'available':'locked');
+     $$('.gv-status',b).forEach(function(x){
+       if(x.dataset.state!==state){
+         x.dataset.state=state;
+         x.innerHTML=vis?tickSVG():(avail?'<span class="gv-open" aria-hidden="true">'+icon('plus')+'</span>':'<span class="lki" aria-hidden="true">'+icon('lock')+'</span>');
+       }
+     });
    });
  }
- P.onBusy=mark;
+ P.onBusy=function(){mark();updateMotion();};
+
  btns.forEach(function(b,j){
    b.addEventListener('click',function(){
      if(b.getAttribute('aria-disabled')==='true')return;
-     var first=!s.heard[j];s.vis[j]=1;mark();
+     var first=!s.heard[j];
+     d.goals.forEach(function(g){hide(el,keys(g.segs));});
+     s.data.active=j;s.vis[j]=1;mark();
      var segs=d.goals[j].segs;
      P.resetNext=function(){hide(el,keys(segs));};
      P.run(segs,function(i,g){reveal(el,g.k);},function(){
        s.heard[j]=1;mark();
-       if(d.goals.every(function(_,x){return s.heard[x];}))P.complete(d);
+       if(d.goals.every(function(_,x){return s.heard[x];})&&!s.done)P.complete(d);
        else if(first&&btns[j+1])btns[j+1].focus({preventScroll:true});
      });
    });
  });
+
+ function updatePhrases(){
+   people.forEach(function(p){
+     var fig=$('.gv-'+p.cls,el),shown=fig.classList.contains('on');
+     $('.gv-name',fig).classList.toggle('on',shown);
+     var active=P.last&&P.last.list[P.last.idx]&&P.last.list[P.last.idx].k===p.k&&!P.last.done;
+     var phrase=shown&&(!active||P.last.inGap||P.clipProgress(p.k)>=(p.cls==='dana'?.62:.22));
+     $('.gv-phrase',fig).classList.toggle('on',!!phrase);
+   });
+ }
+ var phraseTimer=setInterval(function(){if(!el.isConnected){clearInterval(phraseTimer);return;}updatePhrases();},80);
+ el.gvSync=function(){mark();updateMotion();updatePhrases();};
  return function(){
-   if(s.done){restore(el,a);d.goals.forEach(function(g,j){s.vis[j]=1;s.heard[j]=1;restore(el,g.segs);});s.data.introDone=true;mark();return;}
-   if(s.data.introDone){restore(el,a);mark();return;}
-   P.resetNext=function(){hide(el,keys(a));};
-   P.run(a,function(i,g){reveal(el,g.k);},function(){s.data.introDone=true;mark();if(btns[0])btns[0].focus({preventScroll:true});});
+   if(s.done||s.data.introDone){
+     restore(el,a);
+     if(s.data.active!=null){
+       if(s.heard[s.data.active])restore(el,d.goals[s.data.active].segs);
+       else s.data.active=null;
+     }
+     mark();updateMotion();
+     var all=d.goals.every(function(_,x){return s.heard[x];});
+     if(all&&!s.done)P.complete(d);
+     return;
+   }
+   P.resetNext=function(){hide(el,keys(a));mark();updateMotion();};
+   mark();
+   P.run(a,function(i,g){reveal(el,g.k);mark();updateMotion();},function(){
+     s.data.introDone=true;mark();updateMotion();if(btns[0])btns[0].focus({preventScroll:true});
+   });
  };
 }});
 
@@ -275,7 +359,7 @@ P.register('s05',{render:function(el,s,d){
   '<div class="persp-grid">'+
    '<figure class="persp-fig ci" data-k="'+a[0].k+'" aria-hidden="true">'+
      '<div class="frame goldframe" aria-hidden="true"></div>'+
-     '<div class="photo"><img src="assets/img/paul_study.webp?v=f677330f4083" alt="A sunlit study table with classic navy and cream hardcover books, an open journal, a gold fountain pen, and a brass compass"></div>'+
+     '<div class="photo"><img src="assets/img/paul_study.webp?v=1578dfcbe35b" alt="A sunlit study table with classic navy and cream hardcover books, an open journal, a gold fountain pen, and a brass compass"></div>'+
      '<button type="button" class="reslink ci" data-k="'+a[3].k+'" aria-hidden="true">'+icon('play')+'<span>Open full welcome videos in Resources</span></button>'+
    '</figure>'+
    '<div class="persp-r">'+
@@ -664,7 +748,7 @@ P.register('s10',{render:function(el,s,d){
      '<div class="pdf-card ci" data-k="'+d.pdf.k+'" aria-hidden="true">'+
        '<span class="pdf-ic">'+icon('dl')+'</span>'+
        '<div><b>My Sovereignty 101 Study Plan</b><p>'+esc(d.pdf.o)+'</p></div>'+
-       '<a class="pdf-btn" href="assets/docs/My_Sovereignty_101_Study_Plan.pdf?v=f677330f4083" download="My_Sovereignty_101_Study_Plan.pdf">Download PDF</a>'+
+       '<a class="pdf-btn" href="assets/docs/My_Sovereignty_101_Study_Plan.pdf?v=1578dfcbe35b" download="My_Sovereignty_101_Study_Plan.pdf">Download PDF</a>'+
      '</div>'+
    '</div>'+
   '</div>'+
@@ -891,8 +975,8 @@ P.register('s18',{render:function(el,s,d){
      T('p','res-p subtle',seq[2])+
      (passed?(
        '<div class="duo-mini ci" data-k="'+seq[1].k+'" aria-hidden="true">'+
-         '<figure><img src="assets/img/dana_happy.webp?v=f677330f4083" alt="Dana smiling with her phone and notebook"><figcaption>Dana is exploring Law and Consent.</figcaption></figure>'+
-         '<figure><img src="assets/img/omar_happy.webp?v=f677330f4083" alt="Omar smiling with his weekly study planner"><figcaption>Omar has his Sunday study hour ready.</figcaption></figure>'+
+         '<figure><img src="assets/img/dana_happy.webp?v=1578dfcbe35b" alt="Dana smiling with her phone and notebook"><figcaption>Dana is exploring Law and Consent.</figcaption></figure>'+
+         '<figure><img src="assets/img/omar_happy.webp?v=1578dfcbe35b" alt="Omar smiling with his weekly study planner"><figcaption>Omar has his Sunday study hour ready.</figcaption></figure>'+
        '</div>'+
        '<div class="conf-box ci" data-k="'+seq[2].k+'" aria-hidden="true">'+
          '<span class="conf-lbl">How confident do you feel starting Module 2?</span>'+
@@ -950,6 +1034,7 @@ P.syncSeek=function(list,i,visible){
      $$('.cardwrap',root).forEach(function(w,idx){if((idx===1&&f>.30)||(idx===2&&f>.60))w.classList.add('on');});
    },60);
  }
+ if(root.gvSync)root.gvSync();
 };
 
 P.start();

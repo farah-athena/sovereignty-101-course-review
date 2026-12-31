@@ -20,9 +20,9 @@ window.CONTENT={
   "s02_6": "Before we begin, please confirm the educational purpose notice.",
   "s02_ack1": "Thank you. Everything in this Masterclass is for educational purposes only, and is not legal advice.",
   "s03_1": "Meet Dana and Omar.",
-  "s03_2": "Dana opens the course on her phone and wants to know where to begin.",
-  "s03_3": "Omar has one hour a week and wants a simple study plan.",
-  "s03_4": "Select each goal, in order, to see what you will learn in Module 1.",
+  "s03_2": "Dana wants to know where to begin.",
+  "s03_3": "Omar has one hour a week to study.",
+  "s03_4": "Select each tile, in order.",
   "s03_g1": "You will be able to explain the foundational meanings of sovereignty and informed consent in your own words within an educational context.",
   "s03_g2": "You will be able to identify the five thematic parts of the Sovereignty 101 Masterclass and what each part covers.",
   "s03_g3": "You will be able to distinguish the purpose of each Masterclass study tool, including interactive lessons, flashcards, knowledge checks, class recordings, and counselor calls.",
@@ -161,7 +161,11 @@ window.CONTENT={
   "s18_f1": "You are almost there.",
   "s18_f2": "You need 80 percent, or four of five, to pass Module 1.",
   "s18_f3": "Select Retry Knowledge Check below to try the five questions again.",
-  "s18_conf": "Thank you for sharing. Small steps add up, and you are in charge of your learning."
+  "s18_conf": "Thank you for sharing. Small steps add up, and you are in charge of your learning.",
+  "s03_t1": "Sovereignty and Consent.",
+  "s03_t2": "Five-Part Roadmap.",
+  "s03_t3": "Study Toolkit.",
+  "s03_t4": "Weekly Study Routine."
  },
  "durations": {
   "next": 1.87,
@@ -181,9 +185,9 @@ window.CONTENT={
   "s02_6": 5.33,
   "s02_ack1": 7.58,
   "s03_1": 2.16,
-  "s03_2": 4.49,
-  "s03_3": 4.25,
-  "s03_4": 4.7,
+  "s03_2": 2.5,
+  "s03_3": 2.86,
+  "s03_4": 2.62,
   "s03_g1": 8.57,
   "s03_g2": 8.02,
   "s03_g3": 12.38,
@@ -322,7 +326,11 @@ window.CONTENT={
   "s18_f1": 1.87,
   "s18_f2": 4.99,
   "s18_f3": 4.56,
-  "s18_conf": 5.06
+  "s18_conf": 5.06,
+  "s03_t1": 2.3,
+  "s03_t2": 1.87,
+  "s03_t3": 1.87,
+  "s03_t4": 1.97
  },
  "cues": {
   "next": 0.237,
@@ -342,9 +350,9 @@ window.CONTENT={
   "s02_6": 0.267,
   "s02_ack1": 0.253,
   "s03_1": 0.254,
-  "s03_2": 0.263,
-  "s03_3": 0.245,
-  "s03_4": 0.26,
+  "s03_2": 0.257,
+  "s03_3": 0.248,
+  "s03_4": 0.265,
   "s03_g1": 0.264,
   "s03_g2": 0.258,
   "s03_g3": 0.251,
@@ -483,7 +491,11 @@ window.CONTENT={
   "s18_f1": 0.264,
   "s18_f2": 0.27,
   "s18_f3": 0.257,
-  "s18_conf": 0.262
+  "s18_conf": 0.262,
+  "s03_t1": 0.264,
+  "s03_t2": 0.308,
+  "s03_t3": 0.269,
+  "s03_t4": 0.25
  },
  "slides": [
   {
@@ -584,18 +596,38 @@ window.CONTENT={
     },
     {
      "k": "s03_2",
-     "t": "Dana opens the course on her phone and wants to know where to begin.",
-     "o": "Dana opens the course on her phone and wants to know where to begin."
+     "t": "Dana wants to know where to begin.",
+     "o": "Dana wants to know where to begin."
     },
     {
      "k": "s03_3",
-     "t": "Omar has one hour a week and wants a simple study plan.",
-     "o": "Omar has one hour a week and wants a simple study plan."
+     "t": "Omar has one hour a week to study.",
+     "o": "Omar has one hour a week to study."
+    },
+    {
+     "k": "s03_t1",
+     "t": "Sovereignty and Consent.",
+     "o": "Sovereignty and Consent."
+    },
+    {
+     "k": "s03_t2",
+     "t": "Five-Part Roadmap.",
+     "o": "Five-Part Roadmap."
+    },
+    {
+     "k": "s03_t3",
+     "t": "Study Toolkit.",
+     "o": "Study Toolkit."
+    },
+    {
+     "k": "s03_t4",
+     "t": "Weekly Study Routine.",
+     "o": "Weekly Study Routine."
     },
     {
      "k": "s03_4",
-     "t": "Select each goal, in order, to see what you will learn in Module 1.",
-     "o": "Select each goal, in order, to see what you will learn in Module 1."
+     "t": "Select each tile, in order.",
+     "o": "Select each tile, in order."
     }
    ],
    "goals": [
@@ -608,7 +640,12 @@ window.CONTENT={
        "t": "You will be able to explain the foundational meanings of sovereignty and informed consent in your own words within an educational context.",
        "o": "You will be able to explain the foundational meanings of sovereignty and informed consent in your own words within an educational context."
       }
-     ]
+     ],
+     "label": {
+      "k": "s03_t1",
+      "t": "Sovereignty and Consent.",
+      "o": "Sovereignty and Consent."
+     }
     },
     {
      "title": "Five-Part Roadmap",
@@ -619,7 +656,12 @@ window.CONTENT={
        "t": "You will be able to identify the five thematic parts of the Sovereignty 101 Masterclass and what each part covers.",
        "o": "You will be able to identify the five thematic parts of the Sovereignty 101 Masterclass and what each part covers."
       }
-     ]
+     ],
+     "label": {
+      "k": "s03_t2",
+      "t": "Five-Part Roadmap.",
+      "o": "Five-Part Roadmap."
+     }
     },
     {
      "title": "Study Toolkit",
@@ -630,7 +672,12 @@ window.CONTENT={
        "t": "You will be able to distinguish the purpose of each Masterclass study tool, including interactive lessons, flashcards, knowledge checks, class recordings, and counselor calls.",
        "o": "You will be able to distinguish the purpose of each Masterclass study tool, including interactive lessons, flashcards, knowledge checks, class recordings, and counselor calls."
       }
-     ]
+     ],
+     "label": {
+      "k": "s03_t3",
+      "t": "Study Toolkit.",
+      "o": "Study Toolkit."
+     }
     },
     {
      "title": "Weekly Study Routine",
@@ -641,7 +688,12 @@ window.CONTENT={
        "t": "You will be able to select an effective self-paced study routine using the Watch, Try, and Do method to fit realistic weekly schedules.",
        "o": "You will be able to select an effective self-paced study routine using the Watch, Try, and Do method to fit realistic weekly schedules."
       }
-     ]
+     ],
+     "label": {
+      "k": "s03_t4",
+      "t": "Weekly Study Routine.",
+      "o": "Weekly Study Routine."
+     }
     }
    ],
    "close": []
@@ -1809,5 +1861,5 @@ window.CONTENT={
    "close": []
   }
  ],
- "version": "f677330f4083"
+ "version": "1578dfcbe35b"
 };
