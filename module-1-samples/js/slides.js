@@ -5,107 +5,150 @@ function $(s,r){return (r||document).querySelector(s);}
 function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));}
 var esc=P.esc;
 var IC={
- crown:'<path d="M3 8l4.5 4L12 5l4.5 7L21 8l-1.8 10H4.8z"/><path d="M5 21h14"/>',
- check:'<circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/>',
- book:'<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5A2.5 2.5 0 0 1 4 20.5z"/><path d="M9 8h7M9 11.5h5"/>',
+ book:'<path d="M12 6.5C9.5 4.5 6 4 3 4.5v14c3-.5 6.5 0 9 2 2.5-2 6-2.5 9-2v-14c-3-.5-6.5 0-9 2z"/><path d="M12 6.5v14M6 9h3M6 12h3M15 9h3M15 12h3"/>',
+ compass:'<circle cx="12" cy="12" r="9.3"/><path d="M15.8 8.2l-2.2 5.4-5.4 2.2 2.2-5.4z"/><path d="M12 1.5v1M12 21.5v1M1.5 12h1M21.5 12h1"/>',
+ handshake:'<path d="M4 5h11a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9l-5 3z"/><path d="M7.5 9.8l2 2 4-4"/><path d="M17 9h3a1 1 0 0 1 1 1v10l-4-2h-5a1 1 0 0 1-1-1v-2"/>',
  tap:'<path d="M9 11V5.5a1.8 1.8 0 0 1 3.6 0V11"/><path d="M12.6 10.5a1.6 1.6 0 0 1 3.2 0V12"/><path d="M15.8 11.5a1.6 1.6 0 0 1 3.2 0v4.2A5.3 5.3 0 0 1 13.7 21h-.9a5 5 0 0 1-4-2l-3-4a1.7 1.7 0 0 1 2.6-2.1L9 13.6"/>',
  lock:'<rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/>',
- clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
- layers:'<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 12l9 5 9-5"/><path d="M3 16l9 5 9-5"/>',
- spark:'<path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/>',
- chat:'<path d="M4 5h16v11H9l-5 4z"/>'
+ plus:'<path d="M12 5v14M5 12h14"/>'
 };
 function icon(n,c){return '<svg viewBox="0 0 24 24" aria-hidden="true"'+(c?' class="'+c+'"':'')+'>'+(IC[n]||'')+'</svg>';}
-function tick(){return '<span class="tick" aria-hidden="true">\u2713</span>';}
-function lockI(){return '<span class="lki" aria-hidden="true">'+icon('lock')+'</span>';}
+function reveal(root,k){$$('[data-k]',root).forEach(function(x){if(x.getAttribute('data-k')===k){x.classList.add('on');x.setAttribute('aria-hidden','false');}});}
+function hide(root,keys){$$('[data-k]',root).forEach(function(x){if(!keys||keys.indexOf(x.getAttribute('data-k'))!==-1){x.classList.remove('on');x.setAttribute('aria-hidden','true');}});$$('.parent-reveal',root).forEach(function(x){if(x.syncParent)x.syncParent();});}
+function T(tag,cls,g){var text=cls==='ct'?g.o.replace(/\.$/,''):g.o;return '<'+tag+' class="'+cls+' ci" data-k="'+g.k+'" aria-hidden="true">'+esc(text)+'</'+tag+'>';}
+function keys(list){return list.map(function(g){return g.k;});}
+function restore(el,list){list.forEach(function(g){reveal(el,g.k);});}
 
 /* ---------- S01 Welcome ---------- */
 P.register('s01',{render:function(el,s,d){
- var on=s.done?' on':'';
+ var a=d.intro;
  el.innerHTML='<div class="cv welcome">'+
+  '<div class="ambient" aria-hidden="true"></div>'+
   '<div class="wl">'+
-   '<div class="chips ci'+on+'" data-i="1"><span class="chip gold">Module 1</span><span class="chip">Sovereignty 101 Masterclass</span><span class="chip">Creditor Academy</span></div>'+
-   '<h1 class="wt ci'+on+'" data-i="1"><span class="big">Sovereignty <em>101</em></span><span class="sub">Welcome to the Sovereignty 101 Masterclass</span></h1>'+
-   '<p class="wgreet ci'+on+'" data-i="0">Welcome, friend.</p>'+
-   '<p class="wby ci'+on+'" data-i="1">With PaulMichael Rowland, Creditor Academy</p>'+
-   '<ul class="wpts">'+
-    '<li class="ci'+on+'" data-i="2"><span class="pn">1</span><span>What it means to be sovereign</span></li>'+
-    '<li class="ci'+on+'" data-i="3"><span class="pn">2</span><span>Where your rights come from</span></li>'+
-    '<li class="ci'+on+'" data-i="3"><span class="pn">3</span><span>How consent, law and status fit together</span></li>'+
-   '</ul>'+
-   '<p class="wnote ci'+on+'" data-i="4">'+icon('book')+'<span>For educational purposes only. Not legal advice.</span></p>'+
+   '<h1 class="wt"><span class="titlemask ci" data-k="'+a[0].k+'" aria-hidden="true"><span class="big">Sovereignty <em>101</em></span><span class="goldline" aria-hidden="true"></span></span></h1>'+
+   T('p','wgreet',a[1])+
+   '<ul class="wpts">'+a.slice(2,5).map(function(g,j){return '<li class="ci" data-k="'+g.k+'" aria-hidden="true"><span class="pn" aria-hidden="true">'+(j+1)+'</span><span>'+esc(g.o)+'</span></li>';}).join('')+'</ul>'+
+   T('p','wnote',a[5])+
   '</div>'+
-  '<figure class="wr ci'+on+'" data-i="0"><img src="assets/img/welcome_desk.webp" alt="An open notebook with handwritten notes and a fountain pen on a sunlit wooden desk, beside a cup of tea and a closed navy notebook"><figcaption><b>Welcome to the Sovereignty 101 Masterclass</b><span>Start here. Meet the course and learn how to move around it.</span></figcaption></figure>'+
+  '<figure class="wr"><div class="frame goldframe" aria-hidden="true"></div><div class="frame thinframe" aria-hidden="true"></div><div class="photo"><img src="assets/img/welcome_desk.webp" alt="An open notebook with handwritten notes and a fountain pen on a sunlit wooden desk, beside a cup of tea and a closed navy notebook"><span class="sheen" aria-hidden="true"></span></div></figure>'+
  '</div>';
- var items=$$('.ci',el);
- function light(i){items.forEach(function(x){if(+x.getAttribute('data-i')<=i)x.classList.add('on');});}
- if(s.done){light(9);return function(){};}
- P.setHint('Listen to the welcome.');
- return function(){P.run(d.intro,function(i){light(i);},function(){light(9);P.complete(d,false);});};
+ var wr=$('.wr',el);
+ if(s.done){restore(el,a);wr.classList.add('on');P.last=null;}
+ function play(){
+   P.resetNext=function(){hide(el);wr.classList.remove('on');};
+   P.run(a,function(i,g){reveal(el,g.k);if(i===0)wr.classList.add('on');},function(){P.complete(d,false);});
+ }
+ return play;
 }});
 
-/* ---------- S04 Sovereignty & Consent cards ---------- */
+/* ---------- S04 Sovereignty and Consent: 3D flip cards ---------- */
 P.register('s04',{render:function(el,s,d){
- var on=s.done?' on':'';
- el.innerHTML='<div class="cv cards">'+
-  '<div class="hd"><span class="eyb ci on">Core ideas</span><h2 class="h2 ci on">What Sovereignty &amp; Consent Mean</h2>'+
-  '<p class="ins ci'+on+'" data-i="1">'+icon('tap')+'Select each card, in order, to learn what it means.</p></div>'+
+ var a=d.intro;
+ el.innerHTML='<div class="cv cards"><div class="ambient" aria-hidden="true"></div>'+
+  '<div class="hd">'+T('h2','h2',a[0])+
+   '<p class="ins ci" data-k="'+a[1].k+'" aria-hidden="true">'+icon('tap')+'<span>'+esc(a[1].o)+'</span></p></div>'+
   '<div class="crow" role="group" aria-label="Concept cards">'+d.cards.map(function(c,j){
-    return '<button class="ccard" data-j="'+j+'" aria-describedby="cst'+j+'"><span class="cnum">Card '+(j+1)+' of '+d.cards.length+'</span><span class="cic">'+icon(c.icon)+'</span>'+
-     '<span class="ct">'+esc(c.title)+'</span><span class="cbody">'+esc(c.body)+'</span><span class="cst" id="cst'+j+'"></span><span class="cbadge" aria-hidden="true"></span></button>';}).join('')+'</div>'+
-  '<div class="cdone" id="cdone" role="status"></div>'+
+    var v=c.vo;
+    return '<div class="cardwrap ci" data-card="'+j+'"><span class="layer l2" aria-hidden="true"></span><span class="layer l1" aria-hidden="true"></span>'+
+     '<button class="ccard" data-j="'+j+'" aria-disabled="true"><span class="flip">'+
+      '<span class="face front"><span class="rings" aria-hidden="true"><i></i><i></i><i></i></span><span class="medallion">'+icon(c.icon)+'</span><span class="frontaction" aria-hidden="true"></span><span class="cardshine" aria-hidden="true"></span></span>'+
+      '<span class="face backface"><span class="backicon">'+icon(c.icon)+'</span>'+
+       T('span','ct',v[0])+'<span class="backrule" aria-hidden="true"></span>'+
+       '<span class="cbody">'+T('span','cline',v[1])+T('span','cline',v[2])+'</span><span class="cardshine" aria-hidden="true"></span></span>'+
+     '</span><span class="cbadge" aria-hidden="true"></span></button></div>';}).join('')+'</div>'+
  '</div>';
- var btns=$$('.ccard',el), cdone=$('#cdone',el);
- function nextIdx(){for(var x=0;x<btns.length;x++)if(!s.vis[x])return x;return -1;}
- function mark(){var nx=nextIdx();btns.forEach(function(b,j){var v=!!s.vis[j],locked=!v&&j!==nx&&!s.done;
-   b.classList.toggle('visited',v);b.classList.toggle('locked',locked);b.classList.toggle('next',j===nx&&!s.done);
-   b.setAttribute('aria-disabled',locked?'true':'false');
-   b.querySelector('.cbadge').innerHTML=v?tick():(locked?lockI():'');
-   b.querySelector('.cst').textContent=v?'Visited. '+d.cards[j].title+': '+d.cards[j].body:(locked?'Locked. Opens after card '+j+' is visited.':'Select to reveal.');
-  });
-  var all=nextIdx()===-1;
-  cdone.innerHTML=all?'<span class="big-tick" aria-hidden="true">\u2713</span><span>All three cards visited.</span>':'<span class="prog">'+btns.filter(function(b,j){return s.vis[j];}).length+' of 3 cards visited</span>';
-  cdone.classList.toggle('ok',all);
+ var wraps=$$('.cardwrap',el),btns=$$('.ccard',el);
+ var timer=null;
+ function nextIdx(){for(var x=0;x<btns.length;x++)if(!s.heard[x])return x;return -1;}
+ function isActive(j){return s.data.active===j;}
+ function mark(){
+   var nx=nextIdx();
+   btns.forEach(function(b,j){
+     var v=!!s.heard[j], active=isActive(j), busy=s.data.active!=null;
+     var available=s.data.introDone&&!busy&&(v||j===nx);
+     var locked=!v&&j!==nx;
+     b.classList.toggle('visited',v);
+     b.classList.toggle('flipped',v||active);
+     b.classList.toggle('locked',locked);
+     b.classList.toggle('next',!!s.data.introDone&&!busy&&j===nx&&!v);
+     b.classList.toggle('active',active);
+     b.setAttribute('aria-disabled',available?'false':'true');
+     var spoken=$$('[data-k].on',b).map(function(x){return x.textContent;}).join(' ');
+b.setAttribute('aria-label','Card '+(j+1)+(v?', visited. '+spoken+' Replay card.':active?', playing. '+spoken:locked?', locked.':', available. Select to reveal.'));
+     var badge=b.querySelector('.cbadge');
+     var mode=v?'visited':locked?'locked':active?'active':'next';
+     if(badge.getAttribute('data-mode')!==mode){
+       badge.setAttribute('data-mode',mode);
+       badge.innerHTML=v?'<span class="tick"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="18"/><path d="M12 20.5l5.5 5.5L28.5 15"/></svg></span>':locked?'<span class="lki">'+icon('lock')+'</span>':'';
+     }
+     b.querySelector('.frontaction').innerHTML=locked?icon('lock'):icon('plus');
+   });
  }
- btns.forEach(function(b,j){b.addEventListener('click',function(){
-   if(b.getAttribute('aria-disabled')==='true'){b.animate([{transform:'none'},{transform:'translateX(-4px)'},{transform:'translateX(4px)'},{transform:'none'}],{duration:280});return;}
-   var first=!s.vis[j];s.vis[j]=true;btns.forEach(function(x){x.classList.remove('cur');});b.classList.add('cur');mark();
-   var all=nextIdx()===-1;
-   P.run(d.cards[j].vo,null,function(){if(all&&!s.done)P.complete(d,false);});
-   if(all)P.setHint('');else P.setHint('Select card '+(nextIdx()+1)+' to continue.');
-  });});
- mark();
- if(s.done){$$('.ci',el).forEach(function(x){x.classList.add('on');});return function(){};}
- P.setHint('Select card 1 to begin.');
- return function(){P.run(d.intro,function(i){$$('.ci',el).forEach(function(x){if(+x.getAttribute('data-i')<=i)x.classList.add('on');});},function(){$$('.ci',el).forEach(function(x){x.classList.add('on');});});};
-}});
+ function showCard(j){wraps[j].classList.add('on');}
+ function open(j){
+   var b=btns[j];
+   if(b.getAttribute('aria-disabled')==='true')return;
+   s.data.active=j;s.data.current=j;
+   var v=d.cards[j].vo;
+   hides(j);
+   mark();
+   // Flip immediately as user feedback, while text still waits for its narration.
+   function hides(){hide(b,keys(v));}
+   function play(){
+     s.data.active=j;mark();
+     P.resetNext=function(){hide(b,keys(v));};
+     P.run(v,function(i,g){reveal(b,g.k);},function(){
+       s.heard[j]=true;s.vis[j]=true;s.data.active=null;mark();
+       if(nextIdx()===-1&&!s.done){el.classList.add('all-complete');P.complete(d,false);}
+     });
+   }
+   play();
+ }
+ btns.forEach(function(b,j){
+   b.addEventListener('click',function(){open(j);});
+   b.addEventListener('pointermove',function(e){
+     if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+     var r=b.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+     b.style.setProperty('--mx',(x*100)+'%');b.style.setProperty('--my',(y*100)+'%');
+   });
+ });
 
-/* ---------- S08 Dana's branching scenario ---------- */
-P.register('s08',{render:function(el,s,d){
- var on=s.done?' on':'';
- el.innerHTML='<div class="cv scen">'+
-  '<div class="hd"><span class="eyb ci on">Scenario</span><h2 class="h2 ci on">Guiding Dana\u2019s First Steps</h2></div>'+
-  '<div class="sleft ci'+on+'" data-i="0"><figure class="dphoto"><img id="dana" src="assets/img/dana_think.webp" alt="Dana, a woman in her thirties in a navy shirt, sits at a light wooden table and looks thoughtfully at her smartphone"><figcaption><b>Dana</b><span>Opened the course on her phone</span></figcaption></figure>'+
-   '<p class="bubble ci'+on+'" data-i="1"><span class="sr">Dana says: </span>\u201C'+esc(d.bubble)+'\u201D</p></div>'+
-  '<div class="sright"><p class="ins ci'+on+'" data-i="2">'+icon('chat')+'What advice would you give Dana? Choose one option.</p>'+
-   '<div class="opts" role="group" aria-label="Advice for Dana">'+d.options.map(function(o,j){return '<button class="opt" data-j="'+j+'"><span class="ol">'+String.fromCharCode(65+j)+'</span><span class="ot">'+esc(o.label)+'</span><span class="os" aria-hidden="true"></span></button>';}).join('')+'</div>'+
-   '<div class="fb" id="fb" role="status" aria-live="polite"><div class="empty">Choose an option to see what happens for Dana.</div></div>'+
-  '</div></div>';
- var opts=$$('.opt',el), fb=$('#fb',el), dana=$('#dana',el), ready=!!s.done;
- function setReady(r){ready=r;opts.forEach(function(b){b.setAttribute('aria-disabled',r?'false':'true');});el.classList.toggle('waiting',!r);}
- function show(j,speak){var o=d.options[j];s.data.choice=j;s.data.seen=s.data.seen||{};s.data.seen[j]=true;
-  opts.forEach(function(b,x){b.classList.toggle('cur',x===j);b.setAttribute('aria-pressed',x===j?'true':'false');b.classList.toggle('seen',!!s.data.seen[x]);b.querySelector('.os').innerHTML=s.data.seen[x]?tick():'';});
-  fb.className='fb show '+(o.good?'good':'alt');
-  fb.innerHTML='<div class="fbtag">'+(o.good?'<span class="big-tick" aria-hidden="true">\u2713</span>':'<span class="alt-ic" aria-hidden="true">!</span>')+esc(o.tag)+'</div><p>'+esc(o.fb)+'</p>'+(Object.keys(s.data.seen).length<3?'<p class="fbmore">You can choose another option to see what happens.</p>':'');
-  if(o.good){dana.src='assets/img/dana_happy.webp';dana.alt='Dana smiles with relief, holding her smartphone at the table beside an open notebook, now knowing where to begin';}
-  else{dana.src='assets/img/dana_think.webp';dana.alt='Dana, a woman in her thirties in a navy shirt, sits at a light wooden table and looks thoughtfully at her smartphone';}
-  if(speak){P.run(o.vo,null,function(){if(!s.done)P.complete(d,true);});}
- }
- opts.forEach(function(b,j){b.addEventListener('click',function(){if(!ready){return;}show(j,true);});});
- if(s.data.choice!=null)show(s.data.choice,false);
- if(s.done){$$('.ci',el).forEach(function(x){x.classList.add('on');});setReady(true);return function(){};}
- setReady(false);P.setHint('Listen, then choose your advice for Dana.');
- return function(){P.run(d.intro,function(i){$$('.ci',el).forEach(function(x){if(+x.getAttribute('data-i')<=i)x.classList.add('on');});},function(){$$('.ci',el).forEach(function(x){x.classList.add('on');});setReady(true);P.setHint('Choose one option.');});};
+ // A card interrupted by leaving the screen can be opened again on return.
+ s.data.active=null;
+ if(s.heard && Object.keys(s.heard).length){d.cards.forEach(function(c,j){if(s.heard[j])restore(btns[j],c.vo);});}
+ mark();
+
+ return function(){
+   if(s.done||s.data.introDone&&nextIdx()===-1){
+     restore(el,a);wraps.forEach(function(w,j){showCard(j);});s.data.introDone=true;mark();
+     if(!s.done)P.complete(d,false);
+     return;
+   }
+   if(s.data.introDone){
+     restore(el,a);wraps.forEach(function(w,j){showCard(j);});mark();return;
+   }
+   clearInterval(timer);
+   P.resetNext=function(){hide(el,keys(a));if(!s.data.introDone)wraps.forEach(function(w){w.classList.remove('on');});};
+   P.run(a,function(i,g){
+     reveal(el,g.k);
+     if(i===1){
+       showCard(0);
+       var tk=P.token;
+       timer=setInterval(function(){
+         if(tk!==P.token){clearInterval(timer);return;}
+         if(P.au.src.indexOf('assets/audio/'+a[1].k+'.mp3')!==-1){
+           var f=P.au.currentTime/C.durations[a[1].k];
+           if(f>.30)showCard(1);
+           if(f>.60)showCard(2);
+         }
+       },60);
+     }
+   },function(){
+     clearInterval(timer);
+     wraps.forEach(function(w,j){showCard(j);});
+     s.data.introDone=true;mark();
+   });
+ };
 }});
 P.start();
 })();
