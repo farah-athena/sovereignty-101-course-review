@@ -885,3 +885,9 @@ svg.tap{width:20px;height:20px;flex:none;color:var(--golddk)}
 /* Polish fixes for [hidden] panels & inline .si icons */
 .m2-tl-detail[hidden],.m2-hs-card[hidden],.m2-tl-empty[hidden],.m2-hs-empty[hidden]{display:none!important}
 .si svg{width:17px!important;height:17px!important;flex:none;fill:none;stroke:currentColor;stroke-width:2}
+
+.rec-pointer .m2-lib-note{gap:14px}
+.rec-pointer-link{margin-top:8px;align-self:flex-start;min-height:46px;padding:10px 16px;font-size:16px;border-radius:12px}
+.rec-pointer-link svg{width:16px;height:16px}
+.rec-pointer .m2-lib-photo{min-height:280px}
+.rec-pointer-note{margin:8px 0 0;font-size:16px;color:#1b365d}

@@ -1,0 +1,170 @@
+html.rec-phone,html.rec-phone body{height:100%;overflow:hidden;background:var(--bg)}
+html.rec-phone #stage{position:fixed!important;left:0!important;top:0!important;width:100vw!important;height:100vh!important;height:100dvh!important;transform:none!important;--cvscale:1}
+html.rec-phone .cv{transform:none!important}
+html.rec-phone .top{height:48px;padding:0 12px;gap:8px}
+html.rec-phone .brand{font-size:14px;gap:8px}
+html.rec-phone .logo{width:28px;height:28px}
+html.rec-phone .ttl{display:none}
+html.rec-phone .resbtn{height:36px;padding:0 10px;font-size:13px}
+html.rec-phone .journey{top:48px;height:30px;padding:0 14px;gap:10px}
+html.rec-phone .jtrack{height:8px}
+html.rec-phone .jline{left:0;right:0;top:3px}
+html.rec-phone #jdots{display:none!important}
+html.rec-phone .jc{position:static;font-size:13px;margin-left:auto}
+html.rec-phone .jc b{font-size:15px}
+html.rec-phone #slide{top:78px!important;bottom:112px!important;overflow-x:hidden!important;overflow-y:auto!important;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+html.rec-phone .sl{position:absolute;inset:0;overflow:visible}
+html.rec-phone .cv{position:relative!important;left:0!important;top:0!important;width:100%!important;height:auto!important;min-height:100%;padding:14px 14px 28px;display:flex;flex-direction:column;gap:12px;overflow:visible}
+html.rec-phone .cv > *{max-width:100%}
+html.rec-phone .wl,html.rec-phone .wr,html.rec-phone .hd,html.rec-phone .crow,html.rec-phone .slhead,html.rec-phone .gv-head,html.rec-phone .gv-people,html.rec-phone .gv-right,html.rec-phone .notice-grid,html.rec-phone .duo-row,html.rec-phone .goals-cv .si,html.rec-phone .goals-grid,html.rec-phone .persp-grid,html.rec-phone .sort-stage,html.rec-phone .road-track,html.rec-phone .road-panel,html.rec-phone .scen-grid,html.rec-phone .tool-grid,html.rec-phone .cycle-grid,html.rec-phone .match-grid,html.rec-phone .match-fb,html.rec-phone .res-grid,html.rec-phone .m2-lens-grid,html.rec-phone .m2-f3-banner,html.rec-phone .m2-f3-row,html.rec-phone .m2-br-grid,html.rec-phone .m2-sort-stage,html.rec-phone .m2-tl-track,html.rec-phone .m2-tl-panel,html.rec-phone .m2-match-grid,html.rec-phone .m2-match .m2-sort-fb,html.rec-phone .m2-hs-grid,html.rec-phone .m2-micro-grid,html.rec-phone .m2-trip-row,html.rec-phone .m2-syn-row,html.rec-phone .m2-syn-duo,html.rec-phone .m2-lib-wrap{position:relative!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;width:auto!important;height:auto!important;max-width:100%;}
+html.rec-phone .slhead,html.rec-phone .gv-head{padding:0!important;margin:0}
+html.rec-phone .sh,html.rec-phone .slhead.compact .sh,html.rec-phone .sh.left,html.rec-phone .gv-head .sh,html.rec-phone .h2{font-size:25px!important;line-height:1.18!important}
+html.rec-phone .si{font-size:15px!important;line-height:1.4}
+html.rec-phone .m2-sub{font-size:15px!important}
+html.rec-phone .welcome .wr{order:-1;height:210px!important;margin:0}
+html.rec-phone .welcome .wr .photo,html.rec-phone .welcome .photo{height:100%}
+html.rec-phone .wl{display:flex;flex-direction:column;gap:10px}
+html.rec-phone .wt .big{font-size:40px!important}
+html.rec-phone .wgreet{font-size:19px!important;margin:0}
+html.rec-phone .wpts{gap:10px!important}
+html.rec-phone .wpts li{font-size:16px!important;gap:12px!important}
+html.rec-phone .wnote{font-size:14px!important}
+html.rec-phone .startrow{flex-wrap:wrap;gap:10px!important}
+html.rec-phone .startbtn{height:54px;min-width:160px}
+html.rec-phone .starttext{font-size:15px!important}
+html.rec-phone .goldframe,html.rec-phone .thinframe{display:none}
+html.rec-phone .notice-grid,html.rec-phone .persp-grid,html.rec-phone .scen-grid,html.rec-phone .tool-grid,html.rec-phone .cycle-grid,html.rec-phone .match-grid,html.rec-phone .res-grid,html.rec-phone .m2-lens-grid,html.rec-phone .m2-br-grid,html.rec-phone .m2-match-grid,html.rec-phone .m2-hs-grid,html.rec-phone .m2-micro-grid,html.rec-phone .m2-lib-top,html.rec-phone .qgrid,html.rec-phone .duo-row,html.rec-phone .goals-grid,html.rec-phone .m2-tl-detail{grid-template-columns:1fr!important;gap:12px!important}
+html.rec-phone .nav-tiles{grid-template-columns:1fr!important}
+html.rec-phone .m2-s02-photo img,html.rec-phone .s02-photo img{width:100%;height:170px;object-fit:cover;border-radius:14px;display:block}
+html.rec-phone .m2-map-lbl{font-size:14.5px!important}
+html.rec-phone .gv-people{height:auto!important;gap:10px!important}
+html.rec-phone .gv-photo{height:150px}
+html.rec-phone .gv-photo img,html.rec-phone .gv-video{height:100%;object-fit:cover}
+html.rec-phone .gv-person figcaption b{font-size:17px!important}
+html.rec-phone .gv-person figcaption span{font-size:13px!important}
+html.rec-phone .gv-right{gap:10px}
+html.rec-phone .gv-ins{position:relative!important;top:auto!important;height:auto!important}
+html.rec-phone .gv-tiles{gap:10px!important}
+html.rec-phone .gv-tile{position:relative!important;height:auto!important;min-height:118px}
+html.rec-phone .gv-flip{position:relative!important;min-height:118px}
+html.rec-phone .gv-face{position:relative!important;min-height:118px}
+html.rec-phone .gv-back{position:absolute!important;inset:0}
+html.rec-phone .m2-s03-tiles .gv-title{font-size:17px!important}
+html.rec-phone .m2-s03-tiles .gv-outcome{font-size:14px!important}
+html.rec-phone .m2-lens-visual{height:220px!important}
+html.rec-phone .m2-lens-frame{height:220px!important;max-height:none}
+html.rec-phone .m2-step-title{font-size:16px!important}
+html.rec-phone .m2-step-pts li{font-size:15px!important}
+html.rec-phone .m2-f3-banner{height:140px!important}
+html.rec-phone .m2-f3-row{grid-template-columns:1fr!important;gap:12px!important}
+html.rec-phone .m2-f3-wrap{height:auto!important;min-height:190px}
+html.rec-phone .m2-f3-card{min-height:190px;height:190px!important}
+html.rec-phone .m2-f3-ttl{font-size:20px!important}
+html.rec-phone .m2-f3-pts li{font-size:15px!important}
+html.rec-phone .m2-br-stage{min-height:230px}
+html.rec-phone .m2-br-bg{object-fit:cover}
+html.rec-phone .m2-br-opt{font-size:15.5px!important;min-height:48px}
+html.rec-phone .m2-br-quote{font-size:15px!important}
+html.rec-phone .m2-scard{font-size:17px!important;min-height:52px;width:100%}
+html.rec-phone .m2-zones,html.rec-phone .m2-zones.cols-3,html.rec-phone .m2-zones.cols-2,html.rec-phone .sort-zones{grid-template-columns:1fr!important;gap:10px!important}
+html.rec-phone .m2-zone{min-height:64px;padding:12px!important}
+html.rec-phone .m2-zone strong{font-size:16px!important}
+html.rec-phone .zpill{font-size:14px!important}
+html.rec-phone .m2-tl-track{height:auto!important}
+html.rec-phone .m2-tl-nodes{grid-template-columns:repeat(4,1fr)!important;gap:6px!important}
+html.rec-phone .m2-tl-med{width:62px!important;height:62px!important}
+html.rec-phone .m2-tl-nm{font-size:12px!important;text-align:center}
+html.rec-phone .m2-tl-yr{font-size:12px!important}
+html.rec-phone .m2-tl-line{top:40px}
+html.rec-phone .m2-tl-detail{display:grid!important;height:auto!important}
+html.rec-phone .m2-tl-photo{height:170px!important;max-height:none}
+html.rec-phone .m2-tl-h{font-size:20px!important}
+html.rec-phone .m2-tl-p{font-size:15px!important}
+html.rec-phone .m2-tl-panel{padding:14px!important}
+html.rec-phone .m2-mitem,html.rec-phone .m2-mtarget{font-size:15px!important;min-height:48px}
+html.rec-phone .m2-hs-canvas{height:250px}
+html.rec-phone .m2-pin{width:46px!important;height:46px!important}
+html.rec-phone .m2-trip-row{grid-template-columns:1fr!important;gap:12px!important}
+html.rec-phone .m2-trip-photo{height:180px!important}
+html.rec-phone .m2-trip-h{font-size:18px!important}
+html.rec-phone .m2-trip-p{font-size:15px!important}
+html.rec-phone .m2-syn-row{grid-template-columns:1fr!important;gap:10px!important;height:auto!important}
+html.rec-phone .m2-syn-card{flex-direction:row;text-align:left;align-items:center;padding:12px 14px;min-height:56px}
+html.rec-phone .m2-syn-txt{font-size:14px!important}
+html.rec-phone .m2-syn-duo{height:auto!important;flex-wrap:wrap;padding:12px!important;font-size:16px!important}
+html.rec-phone .m2-lib-photo{height:150px!important}
+html.rec-phone .m2-lib-grid{grid-template-columns:1fr!important;gap:10px!important}
+html.rec-phone .m2-rec-head strong{font-size:15px!important}
+html.rec-phone .m2-rec-link{min-height:44px;font-size:14px!important}
+html.rec-phone .m2-micro-q{font-size:18px!important}
+html.rec-phone .m2-shields{gap:6px!important}
+html.rec-phone .qphoto img{width:100%;height:170px;object-fit:cover;border-radius:14px}
+html.rec-phone .qstem,html.rec-phone .quiz-cv.with-photo .qstem{font-size:20px!important;margin-bottom:12px}
+html.rec-phone .qopt,html.rec-phone .quiz-cv.with-photo .qopt{font-size:15.5px!important;min-height:50px}
+html.rec-phone .qfoot{flex-direction:column;align-items:stretch;gap:10px!important}
+html.rec-phone .qsub{height:48px}
+html.rec-phone .res-card{align-items:center}
+html.rec-phone .duo-mini{grid-template-columns:1fr!important}
+html.rec-phone .conf-row{flex-wrap:wrap}
+html.rec-phone .cpill{min-height:44px}
+html.rec-phone .retry-qbtn{min-height:44px}
+html.rec-phone #slide img,html.rec-phone #slide video{max-width:100%}
+html.rec-phone .cc{left:10px!important;right:10px!important;bottom:120px!important;transform:none!important;max-width:none!important;width:auto;font-size:14px!important;border-radius:16px}
+html.rec-phone .cc.on{transform:none!important}
+html.rec-phone .cue{bottom:120px!important;max-width:calc(100% - 24px);white-space:nowrap;font-size:14px!important}
+html.rec-phone .gate{top:90px!important}
+html.rec-phone .bot{height:112px;display:grid!important;grid-template-columns:1fr auto;grid-template-rows:48px 48px;gap:6px 8px;padding:6px 10px calc(6px + env(safe-area-inset-bottom))!important;align-items:center}
+html.rec-phone .lft{grid-column:1;grid-row:1;gap:6px!important}
+html.rec-phone .rgt{grid-column:2;grid-row:1 / span 2;flex-direction:column-reverse;gap:6px!important;align-items:stretch}
+html.rec-phone .vo{grid-column:1;grid-row:2;min-width:0}
+html.rec-phone .hint{display:none}
+html.rec-phone .hb{height:44px;min-width:44px;padding:0 10px;justify-content:center}
+html.rec-phone .hb span{display:none}
+html.rec-phone .hb svg{width:20px;height:20px}
+html.rec-phone .nextb,html.rec-phone .bot .back{height:48px;min-width:92px;justify-content:center}
+html.rec-phone .pp{width:44px;height:44px;flex:none}
+html.rec-phone .vt{font-size:12px}
+html.rec-phone .seekw{flex:1;min-width:40px}
+html.rec-phone #seek{height:32px}
+html.rec-phone #drawer,html.rec-phone #resDrawer{width:88%!important;max-width:340px}
+html.rec-phone .gv-photo{height:150px!important;flex:none!important}
+html.rec-phone .gv-wrap{position:relative;min-height:84px;flex:none!important}
+html.rec-phone .gv-tile{position:absolute!important;inset:0!important;height:100%!important}
+html.rec-phone .gv-flip,html.rec-phone .gv-face{min-height:0}
+html.rec-phone .gv-face{position:absolute!important;inset:0}
+html.rec-phone .gv-front{align-items:center}
+html.rec-phone #cc.cc{width:auto!important;max-width:none!important;left:10px!important;right:10px!important;white-space:normal!important}
+html.rec-phone .m2-sort-fb{white-space:normal!important;overflow-wrap:anywhere}
+html.rec-phone .qphoto{height:200px!important}
+html.rec-phone .qphoto img{height:100%!important}
+html.rec-phone .m2-trip-photo{height:190px!important}
+html.rec-phone .startrow{flex-direction:column;align-items:flex-start!important}
+html.rec-phone .starttext{white-space:normal!important;max-width:100%}
+html.rec-phone .welcome,html.rec-phone .welcome *{max-width:100%}
+html.rec-phone #slide{overflow-x:hidden!important}
+html.rec-phone .m2-syn-card{max-width:100%}
+html.rec-phone .gv-wrap{min-height:124px!important}
+html.rec-phone .gv-flip{position:absolute!important;inset:0!important;height:100%!important;min-height:0}
+html.rec-phone .cv{padding-bottom:84px!important}
+
+html.rec-phone,html.rec-phone body{height:100%;overflow:hidden}
+html.rec-phone .rec-grid,html.rec-phone .rec-check-wrap{position:relative!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;width:auto!important;height:auto!important;display:flex!important;flex-direction:column;gap:12px!important}
+html.rec-phone .rec-stage{max-height:none;aspect-ratio:16/9}
+html.rec-phone .rec-title{font-size:22px!important}
+html.rec-phone .rec-big{font-size:34px!important}
+html.rec-phone .rec-origin,html.rec-phone .rec-dur{font-size:14.5px}
+html.rec-phone .rec-listen p{font-size:15px}
+html.rec-phone .rec-check-photo{flex-direction:row;flex-wrap:wrap}
+html.rec-phone .rec-check-photo img{width:calc(50% - 5px);height:120px}
+html.rec-phone .rec-check-photo figcaption{width:100%}
+html.rec-phone .rec-list{grid-template-columns:1fr!important;overflow:visible}
+html.rec-phone .rec-count{left:12px;bottom:12px}
+html.rec-phone .welcome .wr{height:200px!important}
+
+/* keep the intro Start button above the fold on phones */
+html.rec-phone .rec-intro .wr{height:148px!important}
+html.rec-phone .rec-intro .rec-big{font-size:30px!important;line-height:1.12!important}
+html.rec-phone .rec-intro .wl{gap:8px}
+html.rec-phone .rec-intro .wgreet{font-size:17px!important}
+html.rec-phone .rec-intro .startrow{margin-top:8px}
+html.rec-phone .cv.rec-intro{gap:8px;padding-top:10px}

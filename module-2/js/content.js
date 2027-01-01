@@ -17,7 +17,7 @@ window.CONTENT={
   "s02_3": "Lesson 2.2 traces natural rights and consent of the governed through John Locke and Montesquieu.",
   "s02_4": "Lesson 2.3 examines the 1776 Declaration of Independence and its three unalienable rights.",
   "s02_5": "Lesson 2.4 shows how the United States Constitution and We the People place authority in the people.",
-  "s02_6": "Lesson 2.5 explains the three branches of government and checks and balances. Optional archived class recordings sit in the Go Deeper Library.",
+  "s02_6": "Lesson 2.5 explains the three branches of government and checks and balances. PaulMichael's original videos and class recordings are in lesson 2.6, Watch: Paul's Class Recordings and Videos.",
   "s02_7": "Please confirm the educational purpose notice to unlock Next.",
   "s02_ack1": "Thank you. Everything in Module 2 is for educational purposes only, and is not legal advice.",
   "s03_1": "Welcome back, Dana and Omar.",
@@ -160,11 +160,11 @@ window.CONTENT={
   "s20_i2": "Instead, the Capitol, the White House, and the Supreme Court share authority and keep one another in check.",
   "s21_1": "Inside the Three Branches of Government.",
   "s21_2": "Select each landmark hotspot, in order, to explore the Legislative, Executive, and Judicial branches.",
-  "s21_h1a": "Legislative Branch \u2014 United States Congress.",
+  "s21_h1a": "Legislative Branch — United States Congress.",
   "s21_h1b": "Housed at the United States Capitol, Congress writes and passes federal laws.",
-  "s21_h2a": "Executive Branch \u2014 President and Agencies.",
+  "s21_h2a": "Executive Branch — President and Agencies.",
   "s21_h2b": "Led from the White House, the President and executive agencies carry out and enforce federal laws.",
-  "s21_h3a": "Judicial Branch \u2014 Federal Courts.",
+  "s21_h3a": "Judicial Branch — Federal Courts.",
   "s21_h3b": "Led by the United States Supreme Court, the courts interpret laws and settle legal cases.",
   "s22_1": "Checks and Balances Challenge.",
   "s22_2": "Protect constitutional balance across three realistic rounds. Choose which branch checks the action to earn all three balance shields.",
@@ -185,9 +185,9 @@ window.CONTENT={
   "s23_l3": "Link 3: The 1776 Declaration of Independence stated equal, unalienable rights publicly.",
   "s23_l4": "Link 4: The United States Constitution put We the People into a written republican plan.",
   "s23_l5": "Link 5: Three Branches with Checks and Balances prevent any single branch from holding unchecked power.",
-  "s24_1": "Optional: Go Deeper Class Recordings Library.",
-  "s24_2": "These five archived Creditor Academy class recordings from Lessons 2.6 through 2.10 are completely optional and are not required for the final check.",
-  "s24_3": "Explore any preview card below to see its key terms and open the full recording, or select Next whenever you are ready for the Final Knowledge Check.",
+  "s24_1": "PaulMichael's original videos and class recordings are in a separate lesson.",
+  "s24_2": "Open lesson 2.6, Watch: Paul's Class Recordings and Videos, to watch each original video in full, unchanged.",
+  "s24_3": "The recordings are not repeated here. Select Next when you are ready for the Final Knowledge Check.",
   "s25_1": "Final Knowledge Check, Question 1 of 7.",
   "s25_2": "Which statement best describes personal sovereignty and liberty as taught in Lesson 2.1?",
   "s25_ok": "Correct. Personal sovereignty is self-rule over your own life, paired with liberty to live and choose without harming others.",
@@ -238,7 +238,7 @@ window.CONTENT={
   "s02_3": 6.82,
   "s02_4": 8.9,
   "s02_5": 7.54,
-  "s02_6": 10.56,
+  "s02_6": 14.86,
   "s02_7": 4.56,
   "s02_ack1": 7.06,
   "s03_1": 2.95,
@@ -406,9 +406,9 @@ window.CONTENT={
   "s23_l3": 8.3,
   "s23_l4": 6.65,
   "s23_l5": 7.68,
-  "s24_1": 4.06,
-  "s24_2": 11.06,
-  "s24_3": 9.67,
+  "s24_1": 4.97,
+  "s24_2": 9.41,
+  "s24_3": 6.12,
   "s25_1": 3.38,
   "s25_2": 6.24,
   "s25_ok": 9.1,
@@ -459,7 +459,7 @@ window.CONTENT={
   "s02_3": 0.25,
   "s02_4": 0.25,
   "s02_5": 0.25,
-  "s02_6": 0.25,
+  "s02_6": 0.246,
   "s02_7": 0.25,
   "s02_ack1": 0.25,
   "s03_1": 0.25,
@@ -627,9 +627,9 @@ window.CONTENT={
   "s23_l3": 0.259,
   "s23_l4": 0.258,
   "s23_l5": 0.254,
-  "s24_1": 0.251,
-  "s24_2": 0.265,
-  "s24_3": 0.256,
+  "s24_1": 0.255,
+  "s24_2": 0.258,
+  "s24_3": 0.255,
   "s25_1": 0.325,
   "s25_2": 0.254,
   "s25_ok": 0.251,
@@ -701,7 +701,7 @@ window.CONTENT={
     {
      "k": "s01_6",
      "t": "Everything here is for education. It is not legal advice.",
-     "o": "For education only \u2014 not legal advice."
+     "o": "For education only — not legal advice."
     }
    ],
    "close": []
@@ -720,27 +720,27 @@ window.CONTENT={
     {
      "k": "s02_2",
      "t": "Lesson 2.1 explores what personal sovereignty, natural rights, and liberty mean.",
-     "o": "2.1 \u00b7 What Is Sovereignty"
+     "o": "2.1 · What Is Sovereignty"
     },
     {
      "k": "s02_3",
      "t": "Lesson 2.2 traces natural rights and consent of the governed through John Locke and Montesquieu.",
-     "o": "2.2 \u00b7 Natural Rights & the Founders"
+     "o": "2.2 · Natural Rights & the Founders"
     },
     {
      "k": "s02_4",
      "t": "Lesson 2.3 examines the 1776 Declaration of Independence and its three unalienable rights.",
-     "o": "2.3 \u00b7 Declaration of Independence"
+     "o": "2.3 · Declaration of Independence"
     },
     {
      "k": "s02_5",
      "t": "Lesson 2.4 shows how the United States Constitution and We the People place authority in the people.",
-     "o": "2.4 \u00b7 Constitution & We the People"
+     "o": "2.4 · Constitution & We the People"
     },
     {
      "k": "s02_6",
-     "t": "Lesson 2.5 explains the three branches of government and checks and balances. Optional archived class recordings sit in the Go Deeper Library.",
-     "o": "2.5 \u00b7 Three Branches & Checks"
+     "t": "Lesson 2.5 explains the three branches of government and checks and balances. PaulMichael's original videos and class recordings are in lesson 2.6, Watch: Paul's Class Recordings and Videos.",
+     "o": "2.5 · Three Branches & Checks"
     },
     {
      "k": "s02_7",
@@ -752,7 +752,7 @@ window.CONTENT={
     {
      "k": "s02_ack1",
      "t": "Thank you. Everything in Module 2 is for educational purposes only, and is not legal advice.",
-     "o": "Confirmed \u2014 education only, not legal advice."
+     "o": "Confirmed — education only, not legal advice."
     }
    ],
    "close": []
@@ -791,7 +791,7 @@ window.CONTENT={
    ],
    "goals": [
     {
-     "title": "2.1 \u00b7 Personal Sovereignty",
+     "title": "2.1 · Personal Sovereignty",
      "icon": "compass",
      "segs": [
       {
@@ -802,7 +802,7 @@ window.CONTENT={
      ]
     },
     {
-     "title": "2.2 \u00b7 Natural Rights & Founders",
+     "title": "2.2 · Natural Rights & Founders",
      "icon": "book",
      "segs": [
       {
@@ -813,7 +813,7 @@ window.CONTENT={
      ]
     },
     {
-     "title": "2.3 \u00b7 1776 Declaration",
+     "title": "2.3 · 1776 Declaration",
      "icon": "pen",
      "segs": [
       {
@@ -824,7 +824,7 @@ window.CONTENT={
      ]
     },
     {
-     "title": "2.4 \u00b7 U.S. Constitution",
+     "title": "2.4 · U.S. Constitution",
      "icon": "shield",
      "segs": [
       {
@@ -835,7 +835,7 @@ window.CONTENT={
      ]
     },
     {
-     "title": "2.5 \u00b7 Three Branches & Balance",
+     "title": "2.5 · Three Branches & Balance",
      "icon": "layers",
      "segs": [
       {
@@ -857,7 +857,7 @@ window.CONTENT={
     {
      "k": "s04_1",
      "t": "Lesson 2.1: Beyond Kings and Countries.",
-     "o": "2.1 \u00b7 Beyond Kings and Countries"
+     "o": "2.1 · Beyond Kings and Countries"
     },
     {
      "k": "s04_2",
@@ -872,7 +872,7 @@ window.CONTENT={
    ],
    "steps": [
     {
-     "badge": "Step 1 \u00b7 Common Myth",
+     "badge": "Step 1 · Common Myth",
      "title": "The Common Myth",
      "img": "m2_s04_myth.webp",
      "alt": "An ornate antique golden royal crown resting on a deep navy velvet cushion beside a sunlit carved stone palace column",
@@ -890,7 +890,7 @@ window.CONTENT={
      ]
     },
     {
-     "badge": "Step 2 \u00b7 Everyday Reality",
+     "badge": "Step 2 · Everyday Reality",
      "title": "The Everyday Reality",
      "img": "m2_s04_reality.webp",
      "alt": "A confident everyday woman in a cream linen blazer standing peacefully by a sunlit window holding an open journal",
@@ -921,7 +921,7 @@ window.CONTENT={
     {
      "k": "s05_1",
      "t": "Three Core Pillars of Lesson 2.1.",
-     "o": "2.1 \u00b7 Three Core Pillars"
+     "o": "2.1 · Three Core Pillars"
     },
     {
      "k": "s05_2",
@@ -1000,7 +1000,7 @@ window.CONTENT={
     {
      "k": "s06_1",
      "t": "Scenario: Dana's Conversation.",
-     "o": "2.1 \u00b7 Dana's Conversation"
+     "o": "2.1 · Dana's Conversation"
     },
     {
      "k": "s06_2",
@@ -1015,7 +1015,7 @@ window.CONTENT={
    ],
    "opts": [
     {
-     "t": "Natural rights are rights we are born with \u2014 government is meant to protect them, not invent them.",
+     "t": "Natural rights are rights we are born with — government is meant to protect them, not invent them.",
      "ok": true,
      "fb": {
       "k": "s06_r1",
@@ -1024,7 +1024,7 @@ window.CONTENT={
      }
     },
     {
-     "t": "You are right \u2014 sovereignty only applies to monarchs and national governments.",
+     "t": "You are right — sovereignty only applies to monarchs and national governments.",
      "ok": false,
      "fb": {
       "k": "s06_r2",
@@ -1053,7 +1053,7 @@ window.CONTENT={
     {
      "k": "s07_1",
      "t": "Quick Check: Sovereignty in Everyday Life.",
-     "o": "2.1 \u00b7 Sovereignty in Everyday Life"
+     "o": "2.1 · Sovereignty in Everyday Life"
     },
     {
      "k": "s07_2",
@@ -1083,7 +1083,7 @@ window.CONTENT={
      "ok": {
       "k": "s07_ok1",
       "t": "Correct. Making your own informed life decisions reflects personal sovereignty and self-rule.",
-      "o": "Personal Sovereignty \u2014 self-rule."
+      "o": "Personal Sovereignty — self-rule."
      },
      "no": {
       "k": "s07_no1",
@@ -1098,7 +1098,7 @@ window.CONTENT={
      "ok": {
       "k": "s07_ok2",
       "t": "Right. Having inherent dignity from birth is the heart of natural rights.",
-      "o": "Natural Rights \u2014 born with them."
+      "o": "Natural Rights — born with them."
      },
      "no": {
       "k": "s07_no2",
@@ -1113,7 +1113,7 @@ window.CONTENT={
      "ok": {
       "k": "s07_ok3",
       "t": "Exactly. Running your business freely while respecting your neighbors illustrates liberty without harm.",
-      "o": "Liberty Without Harm \u2014 freedom with respect."
+      "o": "Liberty Without Harm — freedom with respect."
      },
      "no": {
       "k": "s07_no3",
@@ -1128,7 +1128,7 @@ window.CONTENT={
      "ok": {
       "k": "s07_ok4",
       "t": "Well done. Recognizing that no ruler had to hand you your basic rights points straight to natural rights.",
-      "o": "Natural Rights \u2014 not granted by rulers."
+      "o": "Natural Rights — not granted by rulers."
      },
      "no": {
       "k": "s07_no4",
@@ -1156,7 +1156,7 @@ window.CONTENT={
     {
      "k": "s08_1",
      "t": "Lesson 2.2: Why the Founders Studied Earlier Thinkers.",
-     "o": "2.2 \u00b7 Why the Founders Studied Thinkers"
+     "o": "2.2 · Why the Founders Studied Thinkers"
     },
     {
      "k": "s08_2",
@@ -1204,7 +1204,7 @@ window.CONTENT={
     {
      "k": "s09_1",
      "t": "Key Thinkers and Consent of the Governed.",
-     "o": "2.2 \u00b7 Locke, Montesquieu & Consent"
+     "o": "2.2 · Locke, Montesquieu & Consent"
     },
     {
      "k": "s09_2",
@@ -1276,7 +1276,7 @@ window.CONTENT={
     {
      "k": "s10_1",
      "t": "The Animated Founding Timeline.",
-     "o": "2.2 \u00b7 Animated Founding Timeline"
+     "o": "2.2 · Animated Founding Timeline"
     },
     {
      "k": "s10_2",
@@ -1294,7 +1294,7 @@ window.CONTENT={
       {
        "k": "s10_n1a",
        "t": "1689: John Locke writes on natural rights.",
-       "o": "1689 \u00b7 John Locke on Natural Rights"
+       "o": "1689 · John Locke on Natural Rights"
       },
       {
        "k": "s10_n1b",
@@ -1312,7 +1312,7 @@ window.CONTENT={
       {
        "k": "s10_n2a",
        "t": "1748: Montesquieu proposes separated powers.",
-       "o": "1748 \u00b7 Montesquieu on Split Power"
+       "o": "1748 · Montesquieu on Split Power"
       },
       {
        "k": "s10_n2b",
@@ -1330,7 +1330,7 @@ window.CONTENT={
       {
        "k": "s10_n3a",
        "t": "1776: The Declaration of Independence.",
-       "o": "1776 \u00b7 Declaration of Independence"
+       "o": "1776 · Declaration of Independence"
       },
       {
        "k": "s10_n3b",
@@ -1348,7 +1348,7 @@ window.CONTENT={
       {
        "k": "s10_n4a",
        "t": "1787: The United States Constitution.",
-       "o": "1787 \u00b7 United States Constitution"
+       "o": "1787 · United States Constitution"
       },
       {
        "k": "s10_n4b",
@@ -1369,7 +1369,7 @@ window.CONTENT={
     {
      "k": "s11_1",
      "t": "Practice: Match the Thinker and Principle.",
-     "o": "2.2 \u00b7 Match Thinker & Principle"
+     "o": "2.2 · Match Thinker & Principle"
     },
     {
      "k": "s11_2",
@@ -1472,7 +1472,7 @@ window.CONTENT={
     {
      "k": "s12_1",
      "t": "Lesson 2.3: 1776 and Declaring Independence.",
-     "o": "2.3 \u00b7 1776: Declaring Independence"
+     "o": "2.3 · 1776: Declaring Independence"
     },
     {
      "k": "s12_2",
@@ -1520,7 +1520,7 @@ window.CONTENT={
     {
      "k": "s13_1",
      "t": "Explore the 1776 Declaration of Independence.",
-     "o": "2.3 \u00b7 Explore the Declaration"
+     "o": "2.3 · Explore the Declaration"
     },
     {
      "k": "s13_2",
@@ -1561,7 +1561,7 @@ window.CONTENT={
       {
        "k": "s13_h2b",
        "t": "Declares the foundational ideal that all people stand on equal moral footing, not divided into born rulers and subjects.",
-       "o": "Equal moral footing \u2014 not born rulers and subjects"
+       "o": "Equal moral footing — not born rulers and subjects"
       }
      ]
     },
@@ -1602,7 +1602,7 @@ window.CONTENT={
     {
      "k": "s14_1",
      "t": "Scenario: Omar Explains Unalienable Rights.",
-     "o": "2.3 \u00b7 Omar Explains 'Unalienable'"
+     "o": "2.3 · Omar Explains 'Unalienable'"
     },
     {
      "k": "s14_2",
@@ -1657,7 +1657,7 @@ window.CONTENT={
     {
      "k": "s15_1",
      "t": "Quick Check: From John Locke to 1776.",
-     "o": "2.3 \u00b7 Quick Check: Locke to 1776"
+     "o": "2.3 · Quick Check: Locke to 1776"
     },
     {
      "k": "s15_2",
@@ -1742,7 +1742,7 @@ window.CONTENT={
     {
      "k": "s16_1",
      "t": "Lesson 2.4: From Declaration to Constitution.",
-     "o": "2.4 \u00b7 From Declaration to Constitution"
+     "o": "2.4 · From Declaration to Constitution"
     },
     {
      "k": "s16_2",
@@ -1790,7 +1790,7 @@ window.CONTENT={
     {
      "k": "s17_1",
      "t": "Constitution, We the People, and a Republic.",
-     "o": "2.4 \u00b7 Constitution, We the People & Republic"
+     "o": "2.4 · Constitution, We the People & Republic"
     },
     {
      "k": "s17_2",
@@ -1869,7 +1869,7 @@ window.CONTENT={
     {
      "k": "s18_1",
      "t": "Scenario: At the Civic Exhibit.",
-     "o": "2.4 \u00b7 Who Is 'We the People'?"
+     "o": "2.4 · Who Is 'We the People'?"
     },
     {
      "k": "s18_2",
@@ -1922,7 +1922,7 @@ window.CONTENT={
     {
      "k": "s19_1",
      "t": "Quick Check: Constitutional Republic versus Top-Down Rule.",
-     "o": "2.4 \u00b7 Republic vs. Top-Down Rule"
+     "o": "2.4 · Republic vs. Top-Down Rule"
     },
     {
      "k": "s19_2",
@@ -2021,7 +2021,7 @@ window.CONTENT={
     {
      "k": "s20_1",
      "t": "Lesson 2.5: Why Split Power Three Ways?",
-     "o": "2.5 \u00b7 Why Split Power Three Ways?"
+     "o": "2.5 · Why Split Power Three Ways?"
     },
     {
      "k": "s20_2",
@@ -2067,7 +2067,7 @@ window.CONTENT={
     {
      "k": "s21_1",
      "t": "Inside the Three Branches of Government.",
-     "o": "2.5 \u00b7 Inside the Three Branches"
+     "o": "2.5 · Inside the Three Branches"
     },
     {
      "k": "s21_2",
@@ -2085,8 +2085,8 @@ window.CONTENT={
      "segs": [
       {
        "k": "s21_h1a",
-       "t": "Legislative Branch \u2014 United States Congress.",
-       "o": "Legislative \u2014 Congress"
+       "t": "Legislative Branch — United States Congress.",
+       "o": "Legislative — Congress"
       },
       {
        "k": "s21_h1b",
@@ -2104,8 +2104,8 @@ window.CONTENT={
      "segs": [
       {
        "k": "s21_h2a",
-       "t": "Executive Branch \u2014 President and Agencies.",
-       "o": "Executive \u2014 President & Agencies"
+       "t": "Executive Branch — President and Agencies.",
+       "o": "Executive — President & Agencies"
       },
       {
        "k": "s21_h2b",
@@ -2123,8 +2123,8 @@ window.CONTENT={
      "segs": [
       {
        "k": "s21_h3a",
-       "t": "Judicial Branch \u2014 Federal Courts.",
-       "o": "Judicial \u2014 Federal Courts"
+       "t": "Judicial Branch — Federal Courts.",
+       "o": "Judicial — Federal Courts"
       },
       {
        "k": "s21_h3b",
@@ -2147,7 +2147,7 @@ window.CONTENT={
     {
      "k": "s22_1",
      "t": "Checks and Balances Challenge.",
-     "o": "2.5 \u00b7 Checks & Balances Challenge"
+     "o": "2.5 · Checks & Balances Challenge"
     },
     {
      "k": "s22_2",
@@ -2272,7 +2272,7 @@ window.CONTENT={
     {
      "k": "s23_1",
      "t": "Synthesis: The Complete Foundation Chain.",
-     "o": "2.5 \u00b7 The Complete Foundation Chain"
+     "o": "2.5 · The Complete Foundation Chain"
     },
     {
      "k": "s23_2",
@@ -2337,77 +2337,25 @@ window.CONTENT={
   {
    "id": "s24",
    "num": "24",
-   "menu": "Go Deeper (Optional)",
+   "menu": "Paul's Recordings",
    "type": "library",
    "img": "m2_s24_archive.webp",
    "alt": "A bright sunlit light oak study desk with a tablet, headphones, and tidy navy and ivory archive binders",
    "intro": [
     {
      "k": "s24_1",
-     "t": "Optional: Go Deeper Class Recordings Library.",
-     "o": "Optional \u00b7 Go Deeper: Class Recordings Library"
+     "t": "PaulMichael's original videos and class recordings are in a separate lesson.",
+     "o": "Paul's recordings are in a separate lesson"
     },
     {
      "k": "s24_2",
-     "t": "These five archived Creditor Academy class recordings from Lessons 2.6 through 2.10 are completely optional and are not required for the final check.",
-     "o": "Optional archive classes (2.6\u20132.10) \u2014 not graded, not required"
+     "t": "Open lesson 2.6, Watch: Paul's Class Recordings and Videos, to watch each original video in full, unchanged.",
+     "o": "Lesson 2.6 · Watch: Paul's Class Recordings and Videos"
     },
     {
      "k": "s24_3",
-     "t": "Explore any preview card below to see its key terms and open the full recording, or select Next whenever you are ready for the Final Knowledge Check.",
-     "o": "Explore any card or click Next for the Final Check"
-    }
-   ],
-   "recordings": [
-    {
-     "num": "2.6",
-     "title": "Self-Ownership & Lawful Authority",
-     "terms": [
-      "Self-Ownership",
-      "Delegated Authority",
-      "Lawful Authority"
-     ],
-     "url": "https://creditorappuniquebucket02082025.s3.us-east-1.amazonaws.com/lesson-resources%2F14589830-148f-4b92-8c88-b155df2836c1-GMT20250512-211848_Recording_1974x1326.mp4"
-    },
-    {
-     "num": "2.7",
-     "title": "Consent & Natural Order",
-     "terms": [
-      "Consent",
-      "Natural Order",
-      "Delegated Power"
-     ],
-     "url": "https://creditorappuniquebucket02082025.s3.us-east-1.amazonaws.com/lesson-resources%2Ff02677a9-611f-4f3b-9420-d82ba3f61cca-GMT20250513-172337_Recording_1760x900.mp4"
-    },
-    {
-     "num": "2.8",
-     "title": "Hierarchy of Authority",
-     "terms": [
-      "Hierarchy of Authority",
-      "Informed Consent",
-      "Statute"
-     ],
-     "url": "https://creditorappuniquebucket02082025.s3.us-east-1.amazonaws.com/lesson-resources%2F6c356193-f42f-462e-b322-3c06aa41bcda-GMT20250515-172340_Recording_1760x900.mp4"
-    },
-    {
-     "num": "2.9",
-     "title": "Who Can Be Sovereign",
-     "terms": [
-      "Equal Protection",
-      "Standing",
-      "Compromise"
-     ],
-     "url": "https://creditorappuniquebucket02082025.s3.us-east-1.amazonaws.com/lesson-resources%2F8eded0f5-ed8e-4392-80f2-1eaf57f1d41b-GMT20250516-213354_Recording_1760x900.mp4"
-    },
-    {
-     "num": "2.10",
-     "title": "Redemption & Remedy Intro",
-     "terms": [
-      "Redemption",
-      "Remedy",
-      "Natural Person"
-     ],
-     "url": "https://creditorappuniquebucket02082025.s3.us-east-1.amazonaws.com/lesson-resources%2Fad290632-f5b0-4c76-b815-ac47abb77f2e-GMT20250610-212419_Recording_1760x900.mp4"
+     "t": "The recordings are not repeated here. Select Next when you are ready for the Final Knowledge Check.",
+     "o": "Select Next for the Final Knowledge Check"
     }
    ],
    "close": []
@@ -2419,7 +2367,7 @@ window.CONTENT={
    "type": "quiz",
    "qnum": 1,
    "qtot": 7,
-   "obj": "EO1 \u00b7 Personal Sovereignty",
+   "obj": "EO1 · Personal Sovereignty",
    "img": "m2_s05_pillars.webp",
    "alt": "Sunlit study table with brass balance scale, compass, and open ivory journal",
    "intro": [
@@ -2471,7 +2419,7 @@ window.CONTENT={
    "type": "quiz",
    "qnum": 2,
    "qtot": 7,
-   "obj": "EO2 \u00b7 Enlightenment Thinkers",
+   "obj": "EO2 · Enlightenment Thinkers",
    "img": "m2_s09_locke.webp",
    "alt": "18th-century scholar desk with antique leather books and quill pen",
    "intro": [
@@ -2523,7 +2471,7 @@ window.CONTENT={
    "type": "quiz",
    "qnum": 3,
    "qtot": 7,
-   "obj": "EO2 \u00b7 Separation of Powers",
+   "obj": "EO2 · Separation of Powers",
    "img": "m2_s08_library.webp",
    "alt": "Grand sunlit historic Enlightenment library",
    "intro": [
@@ -2575,7 +2523,7 @@ window.CONTENT={
    "type": "quiz",
    "qnum": 4,
    "qtot": 7,
-   "obj": "EO3 \u00b7 1776 Declaration",
+   "obj": "EO3 · 1776 Declaration",
    "img": "m2_s12_declaration.webp",
    "alt": "Sunlit 18th-century ivory parchment manuscript and quill",
    "intro": [
@@ -2627,7 +2575,7 @@ window.CONTENT={
    "type": "quiz",
    "qnum": 5,
    "qtot": 7,
-   "obj": "EO4 \u00b7 U.S. Constitution",
+   "obj": "EO4 · U.S. Constitution",
    "img": "m2_s16_constitution.webp",
    "alt": "Sunlit archival parchment constitution charter with brass magnifying glass",
    "intro": [
@@ -2679,7 +2627,7 @@ window.CONTENT={
    "type": "quiz",
    "qnum": 6,
    "qtot": 7,
-   "obj": "EO5 \u00b7 Three Branches",
+   "obj": "EO5 · Three Branches",
    "img": "m2_s21_supremecourt.webp",
    "alt": "Sunlit white marble facade of the United States Supreme Court",
    "intro": [
@@ -2708,7 +2656,7 @@ window.CONTENT={
      "ok": false
     },
     {
-     "t": "None \u2014 laws are never interpreted in court",
+     "t": "None — laws are never interpreted in court",
      "ok": false
     }
    ],
@@ -2731,7 +2679,7 @@ window.CONTENT={
    "type": "quiz",
    "qnum": 7,
    "qtot": 7,
-   "obj": "TO \u00b7 Checks & Balances",
+   "obj": "TO · Checks & Balances",
    "img": "m2_s22_balance.webp",
    "alt": "Balanced antique brass scales of justice on sunlit marble",
    "intro": [
@@ -2802,7 +2750,7 @@ window.CONTENT={
     {
      "k": "s32_f1",
      "t": "Almost there. You need at least 80 percent, or 6 of 7 correct, to pass Module 2.",
-     "o": "Almost there \u2014 80% (6 of 7) is needed to pass."
+     "o": "Almost there — 80% (6 of 7) is needed to pass."
     },
     {
      "k": "s32_f2",
@@ -2812,7 +2760,7 @@ window.CONTENT={
     {
      "k": "s32_f3",
      "t": "Take your time. Every review sharpens your foundation.",
-     "o": "Take your time \u2014 every review sharpens your foundation."
+     "o": "Take your time — every review sharpens your foundation."
     }
    ],
    "conf": {

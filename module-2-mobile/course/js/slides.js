@@ -109,7 +109,7 @@ function renderNotice(el,s,d){
      var label=m.seg.o.replace(/^2\.\d\s*·\s*/,'');
      return '<div class="m2-map-row ci" data-k="'+m.seg.k+'" aria-hidden="true"><span class="m2-map-num">'+m.num+'</span><span class="m2-map-lbl">'+esc(label)+'</span></div>';
     }).join('')+'</div>'+
-    '<div class="m2-deeper-pill ci" data-k="'+a[5].k+'" aria-hidden="true"><span class="m2-deeper-ic">'+icon('film')+'</span><span><strong>Optional:</strong> Go Deeper Recordings Library (2.6–2.10)</span></div>'+
+    '<div class="m2-deeper-pill ci" data-k="'+a[5].k+'" aria-hidden="true"><span class="m2-deeper-ic">'+icon('film')+'</span><span><strong>Lesson 2.6:</strong> Watch: Paul’s Class Recordings and Videos</span></div>'+
    '</div>'+
    '<div class="ed-card ci" data-k="'+a[6].k+'" aria-hidden="true">'+
     '<div class="ed-top"><span class="ed-ic">'+icon('shield')+'</span><h2>Educational Notice</h2></div>'+
@@ -885,16 +885,21 @@ function renderSynthesis(el,s,d){
 }
 
 /* ---------- 16. Optional Go Deeper: Class Recordings Library (S24 - NOT GATING) ---------- */
+function recordingsHref(){
+ var p=location.pathname||'';
+ if(p.indexOf('module-2-mobile')!==-1)return '../../module-2/lesson-2-6-recordings/';
+ if(p.indexOf('/module-2/')!==-1||/\/module-2\/?$/.test(p))return 'lesson-2-6-recordings/';
+ return '';
+}
 function renderLibrary(el,s,d){
  var a=d.intro;
- el.innerHTML='<div class="cv m2-lib">'+
+ var href=recordingsHref();
+ var link=href?('<a class="m2-rec-link rec-pointer-link" href="'+href+'">Open 2.6 Watch: Paul\'s Class Recordings and Videos '+icon('ext')+'</a>'):'<p class="rec-pointer-note">Open the lesson <strong>2.6 Watch: Paul\'s Class Recordings and Videos</strong>.</p>';
+ el.innerHTML='<div class="cv m2-lib rec-pointer">'+
   '<div class="ambient ambient-c" aria-hidden="true"></div>'+
   '<div class="slhead compact">'+T('h1','sh',a[0])+T('p','m2-sub',a[1])+'</div>'+
   '<div class="m2-lib-wrap ci" data-k="'+a[2].k+'" aria-hidden="true">'+
-   '<div class="m2-lib-top"><figure class="m2-lib-photo"><img src="'+imgSrc(d.img)+'" alt="'+esc(d.alt)+'"></figure><div class="m2-lib-note"><span class="m2-opt-badge">Optional Enrichment · Not Graded</span><p>'+esc(a[2].o)+'</p></div></div>'+
-   '<div class="m2-lib-grid">'+d.recordings.map(function(r){
-    return '<div class="m2-rec-card"><div class="m2-rec-head"><span class="m2-map-num">'+r.num+'</span><strong>'+esc(r.title)+'</strong></div><div class="m2-rec-terms">'+r.terms.map(function(tm){return '<span>'+esc(tm)+'</span>';}).join('')+'</div><a class="m2-rec-link" href="'+r.url+'" target="_blank" rel="noopener noreferrer">Open Recording '+icon('ext')+'</a></div>';
-   }).join('')+'</div>'+
+   '<div class="m2-lib-top"><figure class="m2-lib-photo"><img src="'+imgSrc(d.img)+'" alt="'+esc(d.alt)+'"></figure><div class="m2-lib-note"><span class="m2-opt-badge">Separate lesson · Watch in full</span><p>'+esc(a[2].o)+'</p>'+link+'</div></div>'+
   '</div>'+
  '</div>';
  return function(){
