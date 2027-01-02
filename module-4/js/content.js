@@ -1,5 +1,5 @@
 window.CONTENT={
- "version": "m4full-20270101",
+ "version": "m4full-20270102",
  "title": "Module 4: Law and the Administrative State",
  "course": "Sovereignty 101",
  "total": 26,
@@ -44,7 +44,7 @@ window.CONTENT={
   "s05_c2a": "An administrative rule is a rule made by a government agency to carry out a statute.",
   "s05_c2b": "Agencies implement and enforce regulations within the bounds Congress sets.",
   "s05_c3a": "The administrative state is the system of government agencies that make and enforce rules.",
-  "s05_c3b": "Understanding it helps you see how agency action connects to statutory authority and constitutional limits.",
+  "s05_c3b": "Many agencies, Paul explains, perform legislative, executive, and judicial roles without the usual checks and balances.",
   "s06_1": "Scenario: Dana's Agency Letter.",
   "s06_2": "Dana opens a letter from a government agency and assumes it is identical to a constitutional law passed by the people.",
   "s06_3": "Select the coaching response that best helps Dana understand where agency rules come from.",
@@ -68,7 +68,7 @@ window.CONTENT={
   "s08_m1": "Common law develops through court decisions over time, guided by past cases and constitutional limits.",
   "s08_m2": "Courts uphold constitutional boundaries and protect individual rights through reasoned precedent.",
   "s08_r1": "Administrative law governs how government agencies write, apply, and enforce day-to-day regulations.",
-  "s08_r2": "Citizen participation and judicial review help keep agency rules aligned with the Constitution.",
+  "s08_r2": "Due process, judicial review, and citizen participation help protect individual rights in both court proceedings and administrative hearings.",
   "s09_1": "Lesson 4.2: Precedent and Constitutional Oversight.",
   "s09_2": "Select each card, in order, to flip it and master common law, stare decisis, and judicial review.",
   "s09_c1a": "Common law is law built by court decisions over time.",
@@ -101,15 +101,15 @@ window.CONTENT={
   "s12_1": "Lesson 4.3: Authority, Jurisdiction, and Standing.",
   "s12_2": "Select each card, in order, to flip it and learn three foundational terms for understanding agency action.",
   "s12_c1a": "Lawful authority is power that rests on right and consent.",
-  "s12_c1b": "Every agency operates within the statutory authority granted to it, not boundless power.",
+  "s12_c1b": "Legal and lawful are not always the same: legal actions follow statutes or codes, while lawful actions respect natural law, common law, and constitutional rights.",
   "s12_c2a": "Jurisdiction is the reach of a court or office over a person or matter.",
-  "s12_c2b": "An office can act only within the subject matter and territory assigned to it.",
+  "s12_c2b": "Appearing before a court or agency can imply consent to its jurisdiction, so ask what jurisdiction is being asserted.",
   "s12_c3a": "Standing means your place and rights in a matter.",
   "s12_c3b": "Knowing your standing supports calm, informed civic engagement rather than panic.",
   "s13_1": "Lesson 4.3: Checking Agency Authority.",
   "s13_2": "Select each numbered hotspot, in order, to explore three educational questions to ask about any agency notice.",
   "s13_h1a": "Question 1: Statutory Authority.",
-  "s13_h1b": "Ask what law gives this agency its authority. Agencies operate through codes and regulations tied back to statutes.",
+  "s13_h1b": "What law gives this agency its authority? Agencies operate mainly through codes and regulations, and those rules are not always grounded in law.",
   "s13_h2a": "Question 2: Jurisdiction.",
   "s13_h2b": "Ask whether this office actually has reach over this specific person, activity, or matter.",
   "s13_h3a": "Question 3: Standing and Calm Engagement.",
@@ -117,7 +117,7 @@ window.CONTENT={
   "s14_1": "Scenario: Omar Reviews an Agency Notice.",
   "s14_2": "Omar receives an administrative notice in the mail and wants to understand what authority the office has — strictly from a civic education viewpoint.",
   "s14_3": "Select the most constructive educational approach for Omar.",
-  "s14_r1": "Exactly right. Checking statutory authority, jurisdiction, and standing turns confusion into calm, informed understanding — and for any real legal matter, consulting a qualified attorney is wise.",
+  "s14_r1": "Exactly right. Checking statutory authority, jurisdiction, and standing turns confusion into calm, informed understanding — and Omar can research the law himself, including at a public law library.",
   "s14_r2": "Not quite. Panicking skips the basics: agency rules must rest on statutory authority and constitutional limits. Try another response.",
   "s14_r3": "Not quite. Ignoring a notice blindly does not protect your standing. Reading carefully and verifying authority is far wiser. Try again.",
   "s15_1": "Quick Check: Authority, Jurisdiction, or Standing?",
@@ -134,7 +134,7 @@ window.CONTENT={
   "s16_c1a": "The purpose of law is to keep order and protect life, liberty, and property.",
   "s16_c1b": "Without just law, power becomes arbitrary and a society slides toward tyranny.",
   "s16_c2a": "Justice means giving each person what is right and fair.",
-  "s16_c2b": "Law and justice work together so rules serve people rather than only those in power.",
+  "s16_c2b": "Law and justice are not always aligned. Law aims to promote justice, but some laws are unjust or applied unequally.",
   "s16_c3a": "Property is what a person owns — the fruit of their labor, time, and stewardship.",
   "s16_c3b": "Protecting property alongside life and liberty anchors personal freedom.",
   "s17_1": "Lesson 4.4: Legal Institutions Working Together.",
@@ -234,7 +234,7 @@ window.CONTENT={
   "s05_c2a": 5.86,
   "s05_c2b": 5.3,
   "s05_c3a": 6.05,
-  "s05_c3b": 7.3,
+  "s05_c3b": 8.83,
   "s06_1": 3.12,
   "s06_2": 7.73,
   "s06_3": 6.46,
@@ -258,7 +258,7 @@ window.CONTENT={
   "s08_m1": 7.73,
   "s08_m2": 6.6,
   "s08_r1": 6.98,
-  "s08_r2": 6.94,
+  "s08_r2": 9.86,
   "s09_1": 4.75,
   "s09_2": 8.02,
   "s09_c1a": 3.94,
@@ -291,15 +291,15 @@ window.CONTENT={
   "s12_1": 5.4,
   "s12_2": 8.09,
   "s12_c1a": 4.94,
-  "s12_c1b": 6.65,
+  "s12_c1b": 12.62,
   "s12_c2a": 5.3,
-  "s12_c2b": 5.78,
+  "s12_c2b": 8.38,
   "s12_c3a": 3.19,
   "s12_c3b": 5.71,
   "s13_1": 3.98,
   "s13_2": 8.57,
   "s13_h1a": 3.24,
-  "s13_h1b": 8.16,
+  "s13_h1b": 9.82,
   "s13_h2a": 2.59,
   "s13_h2b": 6.31,
   "s13_h3a": 3.91,
@@ -307,7 +307,7 @@ window.CONTENT={
   "s14_1": 3.98,
   "s14_2": 9.67,
   "s14_3": 4.22,
-  "s14_r1": 14.83,
+  "s14_r1": 14.98,
   "s14_r2": 11.21,
   "s14_r3": 11.09,
   "s15_1": 4.2,
@@ -324,7 +324,7 @@ window.CONTENT={
   "s16_c1a": 5.81,
   "s16_c1b": 6.5,
   "s16_c2a": 4.3,
-  "s16_c2b": 5.62,
+  "s16_c2b": 9.24,
   "s16_c3a": 6.07,
   "s16_c3b": 5.62,
   "s17_1": 4.7,
@@ -424,7 +424,7 @@ window.CONTENT={
   "s05_c2a": 0.262,
   "s05_c2b": 0.246,
   "s05_c3a": 0.262,
-  "s05_c3b": 0.264,
+  "s05_c3b": 0.265,
   "s06_1": 0.264,
   "s06_2": 0.26,
   "s06_3": 0.26,
@@ -448,7 +448,7 @@ window.CONTENT={
   "s08_m1": 0.259,
   "s08_m2": 0.252,
   "s08_r1": 0.258,
-  "s08_r2": 0.253,
+  "s08_r2": 0.259,
   "s09_1": 0.247,
   "s09_2": 0.244,
   "s09_c1a": 0.254,
@@ -481,9 +481,9 @@ window.CONTENT={
   "s12_1": 0.254,
   "s12_2": 0.238,
   "s12_c1a": 0.256,
-  "s12_c1b": 0.249,
+  "s12_c1b": 0.246,
   "s12_c2a": 0.258,
-  "s12_c2b": 0.25,
+  "s12_c2b": 0.257,
   "s12_c3a": 0.254,
   "s12_c3b": 0.254,
   "s13_1": 0.265,
@@ -514,7 +514,7 @@ window.CONTENT={
   "s16_c1a": 0.273,
   "s16_c1b": 0.241,
   "s16_c2a": 0.263,
-  "s16_c2b": 0.245,
+  "s16_c2b": 0.246,
   "s16_c3a": 0.257,
   "s16_c3b": 0.255,
   "s17_1": 0.252,
@@ -879,8 +879,8 @@ window.CONTENT={
       },
       {
        "k": "s05_c3b",
-       "t": "Understanding it helps you see how agency action connects to statutory authority and constitutional limits.",
-       "o": "Links agency action to statutory limits"
+       "t": "Many agencies, Paul explains, perform legislative, executive, and judicial roles without the usual checks and balances.",
+       "o": "Agencies can combine several government roles"
       }
      ]
     }
@@ -1097,8 +1097,8 @@ window.CONTENT={
       },
       {
        "k": "s08_r2",
-       "t": "Citizen participation and judicial review help keep agency rules aligned with the Constitution.",
-       "o": "Guided by citizen participation & judicial review"
+       "t": "Due process, judicial review, and citizen participation help protect individual rights in both court proceedings and administrative hearings.",
+       "o": "Due process & judicial review protect rights"
       }
      ]
     }
@@ -1408,8 +1408,8 @@ window.CONTENT={
       },
       {
        "k": "s12_c1b",
-       "t": "Every agency operates within the statutory authority granted to it, not boundless power.",
-       "o": "Grounded in granted statutory authority"
+       "t": "Legal and lawful are not always the same: legal actions follow statutes or codes, while lawful actions respect natural law, common law, and constitutional rights.",
+       "o": "Legal & lawful are not always the same"
       }
      ]
     },
@@ -1425,8 +1425,8 @@ window.CONTENT={
       },
       {
        "k": "s12_c2b",
-       "t": "An office can act only within the subject matter and territory assigned to it.",
-       "o": "Bounded by subject matter & territory"
+       "t": "Appearing before a court or agency can imply consent to its jurisdiction, so ask what jurisdiction is being asserted.",
+       "o": "Appearance can imply consent to jurisdiction"
       }
      ]
     },
@@ -1483,7 +1483,7 @@ window.CONTENT={
       },
       {
        "k": "s13_h1b",
-       "t": "Ask what law gives this agency its authority. Agencies operate through codes and regulations tied back to statutes.",
+       "t": "What law gives this agency its authority? Agencies operate mainly through codes and regulations, and those rules are not always grounded in law.",
        "o": "What law grants this agency power?"
       }
      ]
@@ -1562,7 +1562,7 @@ window.CONTENT={
      "ok": true,
      "fb": {
       "k": "s14_r1",
-      "t": "Exactly right. Checking statutory authority, jurisdiction, and standing turns confusion into calm, informed understanding — and for any real legal matter, consulting a qualified attorney is wise.",
+      "t": "Exactly right. Checking statutory authority, jurisdiction, and standing turns confusion into calm, informed understanding — and Omar can research the law himself, including at a public law library.",
       "o": "Correct: verify statutory authority, jurisdiction & standing calmly."
      }
     },
@@ -1722,8 +1722,8 @@ window.CONTENT={
       },
       {
        "k": "s16_c2b",
-       "t": "Law and justice work together so rules serve people rather than only those in power.",
-       "o": "Ensures rules serve people fairly"
+       "t": "Law and justice are not always aligned. Law aims to promote justice, but some laws are unjust or applied unequally.",
+       "o": "Law & justice are not always aligned"
       }
      ]
     },
